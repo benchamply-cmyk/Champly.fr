@@ -1,0 +1,111 @@
+{
+  "locale": "fr",
+  "editorialStatus": "proposed",
+  "meta": {
+    "title": "Benjamin Champly — Projets, business et digital",
+    "description": "Présentation professionnelle en gestion de projets, développement d'activité et transformation digitale, avec une ouverture internationale."
+  },
+  "ui": {
+    "skip": "Aller au contenu",
+    "menu": "Menu",
+    "home": "Accueil",
+    "presentation": "Présentation",
+    "nautic": "Développement nautique",
+    "contact": "Contact",
+    "theme": "Changer le thème de couleurs",
+    "light": "Clair",
+    "dark": "Sombre",
+    "language": "Langue",
+    "back": "Retour au portail",
+    "email": "Écrire un e-mail",
+    "footer": "Projets · Business · Digital"
+  },
+  "home": {
+    "eyebrow": "Un espace professionnel modulaire",
+    "title": "Benjamin Champly",
+    "intro": "Projets, business et digital. Un espace personnel ouvert à plusieurs secteurs et à l'international.",
+    "presentationDescription": "Gestion de projets, produit et développement d'activité.",
+    "nauticDescription": "Projets et opérations à l'international, avec une orientation yachting.",
+    "visualLabel": "Explorer les différentes directions",
+    "visualImage": ""
+  },
+  "presentation": {
+    "eyebrow": "Présentation professionnelle",
+    "title": "Relier les plans, les équipes et l'exécution.",
+    "intro": "Gestion de projets, gestion de produit et développement d'activité dans plusieurs secteurs et à l'international. Une méthode fondée sur des priorités claires, la coordination et des avancées concrètes.",
+    "pillarsTitle": "Domaines d'intervention",
+    "pillars": [
+      {
+        "title": "Gestion de projets",
+        "body": "Cadrage, priorités, risques et coordination, de la planification à la livraison."
+      },
+      {
+        "title": "Gestion de produit et digital",
+        "body": "Traduire les besoins métier en priorités produit et rapprocher les équipes avec des méthodes agiles, notamment Scrum."
+      },
+      {
+        "title": "Développement d'activité",
+        "body": "Clarifier une offre, identifier des opportunités et organiser les étapes suivantes."
+      },
+      {
+        "title": "Communication",
+        "body": "Rendre les messages et les décisions clairs entre équipes et partenaires."
+      }
+    ],
+    "methodTitle": "Une méthode concrète",
+    "method": [
+      "Comprendre le contexte et l'objectif.",
+      "Définir les priorités et les responsabilités.",
+      "Coordonner l'avancement et lever les obstacles.",
+      "Faire le point, ajuster et transmettre les enseignements."
+    ],
+    "availabilityTitle": "Opportunités",
+    "availability": "Ouvert aux opportunités d'emploi et aux missions de conseil, y compris à l'international.",
+    "contactTitle": "Entrer en contact",
+    "contactText": "Présentez le contexte et l'enjeu. Nous pourrons ensuite discuter de la prochaine étape adaptée.",
+    "sections": [
+      {"id": "pillars", "visible": true, "order": 0},
+      {"id": "method", "visible": true, "order": 1},
+      {"id": "opportunities", "visible": true, "order": 2},
+      {"id": "experience", "visible": false, "order": 3},
+      {"id": "education", "visible": false, "order": 4},
+      {"id": "languages", "visible": false, "order": 5},
+      {"id": "contact", "visible": true, "order": 6}
+    ],
+    "experienceTitle": "Expériences",
+    "experiences": [],
+    "educationTitle": "Formation",
+    "education": [],
+    "languagesTitle": "Langues",
+    "languages": []
+  },
+  "nautic": {
+    "eyebrow": "Développement nautique",
+    "title": "Projets et opérations à l'international.",
+    "intro": "Une orientation professionnelle associant gestion de projets, développement d'activité et coordination opérationnelle, avec le yachting comme secteur privilégié, sans exclusivité.",
+    "focusTitle": "Axes de travail",
+    "focus": [
+      {
+        "title": "Projets",
+        "body": "Structurer les objectifs, les chantiers et les décisions entre plusieurs lieux et équipes."
+      },
+      {
+        "title": "Développement",
+        "body": "Explorer des opportunités et accompagner la création de partenariats."
+      },
+      {
+        "title": "Opérations",
+        "body": "Coordonner les personnes, les informations et les calendriers à l'international."
+      },
+      {
+        "title": "Digital",
+        "body": "Relier les besoins opérationnels à des outils et processus numériques utiles."
+      }
+    ],
+    "note": "L'orientation yachting décrit un axe de développement. Aucune qualification maritime, référence client ou traversée future n'est présentée ici comme acquise.",
+    "contactTitle": "Discuter d'une opportunité",
+    "contactText": "Ouvert aux échanges pour un emploi ou une mission de conseil dans le yachting et dans d'autres secteurs.",
+    "featureImage": "",
+    "featureImageAlt": ""
+  }
+}

@@ -1,0 +1,71 @@
+---
+import "../styles/global.css";
+import themeData from "../config/theme.json";
+import { themeSchema } from "../content/schema.mjs";
+
+const { locale, content, visibleSpaceIds } = Astro.props;
+const theme = themeSchema.parse(themeData);
+const path = locale === "en" ? "/" : "/" + locale + "/";
+const canonical = new URL(path, Astro.site).toString();
+const robots = process.env.CONTEXT === "production" ? "index,follow" : "noindex,nofollow";
+const themeCSS = [
+  ":root {",
+  "--page: " + theme.light.background + ";",
+  "--ink: " + theme.light.text + ";",
+  "--muted: " + theme.light.muted + ";",
+  "--surface: " + theme.light.surface + ";",
+  "--font: " + theme.fontFamily + ";",
+  "--radius: " + theme.radiusPx + "px;",
+  "--space: " + theme.spacingPx + "px;",
+  "}",
+  "html[data-theme='dark'] {",
+  "--page: " + theme.dark.background + ";",
+  "--ink: " + theme.dark.text + ";",
+  "--muted: " + theme.dark.muted + ";",
+  "--surface: " + theme.dark.surface + ";",
+  "}",
+].join("");
+---
+
+<!doctype html>
+<html lang={locale} data-visible-spaces={visibleSpaceIds.join(" ")}>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content={theme.light.background} />
+    <meta name="robots" content={robots} />
+    <meta name="description" content={content.meta.description} />
+    <title>{content.meta.title}</title>
+    <link rel="canonical" href={canonical} />
+    <link rel="alternate" hreflang="en" href={new URL("/", Astro.site).toString()} />
+    <link rel="alternate" hreflang="fr" href={new URL("/fr/", Astro.site).toString()} />
+    <link rel="alternate" hreflang="es" href={new URL("/es/", Astro.site).toString()} />
+    <link rel="alternate" hreflang="x-default" href={new URL("/", Astro.site).toString()} />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <style is:inline set:html={themeCSS}></style>
+    <script is:inline>
+      (() => {
+        const root = document.documentElement;
+        const fragment = location.hash.slice(1);
+        const legacy = ["expertises", "parcours", "methode", "contact"];
+        const available = root.dataset.visibleSpaces.split(" ");
+        root.dataset.view = available.includes("presentation") && (fragment === "presentation" || legacy.includes(fragment))
+          ? "presentation"
+          : available.includes("nautic-development") && fragment === "nautic-development" ? "nautic-development" : "home";
+        root.dataset.enhanced = "true";
+        try {
+          const stored = localStorage.getItem("champly-theme");
+          root.dataset.theme = stored === "light" || stored === "dark"
+            ? stored
+            : matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+        } catch {
+          root.dataset.theme = "light";
+        }
+      })();
+    </script>
+    <script defer src="/navigation.js"></script>
+  </head>
+  <body>
+    <slot />
+  </body>
+</html>

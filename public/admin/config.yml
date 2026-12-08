@@ -1,0 +1,206 @@
+site_url: https://champly.fr
+display_url: https://champly.fr
+media_folder: public/media
+public_folder: /media
+publish_mode: editorial_workflow
+
+backend:
+  name: github
+  repo: benchamply-cmyk/Champly.fr
+  branch: main
+
+collections:
+  - name: translations
+    label: Content by language
+    folder: src/content
+    create: false
+    delete: false
+    publish: false
+    identifier_field: locale
+    extension: json
+    format: json
+    editor:
+      preview: false
+    fields:
+      - { label: Locale, name: locale, widget: hidden }
+      - { label: Editorial status, name: editorialStatus, widget: select, options: [proposed, validated] }
+      - label: Search metadata
+        name: meta
+        widget: object
+        fields:
+          - { label: Page title, name: title, widget: string }
+          - { label: Description, name: description, widget: text }
+      - label: Navigation and controls
+        name: ui
+        widget: object
+        fields:
+          - { label: Skip link, name: skip, widget: string }
+          - { label: Menu, name: menu, widget: string }
+          - { label: Home, name: home, widget: string }
+          - { label: Profile, name: presentation, widget: string }
+          - { label: Nautic Development, name: nautic, widget: string }
+          - { label: Contact, name: contact, widget: string }
+          - { label: Theme switch, name: theme, widget: string }
+          - { label: Light theme, name: light, widget: string }
+          - { label: Dark theme, name: dark, widget: string }
+          - { label: Language, name: language, widget: string }
+          - { label: Back link, name: back, widget: string }
+          - { label: Email button, name: email, widget: string }
+          - { label: Footer, name: footer, widget: string }
+      - label: Portal
+        name: home
+        widget: object
+        fields:
+          - { label: Eyebrow, name: eyebrow, widget: string }
+          - { label: Title, name: title, widget: string }
+          - { label: Intro, name: intro, widget: text }
+          - { label: Profile description, name: presentationDescription, widget: text }
+          - { label: Nautic description, name: nauticDescription, widget: text }
+          - { label: Visual description for assistive technology, name: visualLabel, widget: string }
+          - { label: Portal image, name: visualImage, widget: image, required: false }
+      - label: Profile
+        name: presentation
+        widget: object
+        fields:
+          - { label: Eyebrow, name: eyebrow, widget: string }
+          - { label: Title, name: title, widget: string }
+          - { label: Intro, name: intro, widget: text }
+          - { label: Pillars heading, name: pillarsTitle, widget: string }
+          - label: Pillars
+            name: pillars
+            widget: list
+            summary: "{{fields.title}}"
+            fields:
+              - { label: Title, name: title, widget: string }
+              - { label: Text, name: body, widget: text }
+          - { label: Method heading, name: methodTitle, widget: string }
+          - label: Method steps
+            name: method
+            widget: list
+            field: { label: Step, name: step, widget: string }
+          - { label: Opportunities heading, name: availabilityTitle, widget: string }
+          - { label: Opportunities text, name: availability, widget: text }
+          - { label: Contact heading, name: contactTitle, widget: string }
+          - { label: Contact text, name: contactText, widget: text }
+          - label: Section order and visibility
+            name: sections
+            widget: list
+            allow_add: false
+            allow_remove: false
+            summary: "{{fields.id}}"
+            fields:
+              - { label: Section ID, name: id, widget: select, options: [pillars, method, opportunities, experience, education, languages, contact] }
+              - { label: Visible, name: visible, widget: boolean }
+              - { label: Order, name: order, widget: number, value_type: int, min: 0 }
+          - { label: Experience heading, name: experienceTitle, widget: string }
+          - label: Professional experience
+            name: experiences
+            widget: list
+            summary: "{{fields.role}}"
+            fields:
+              - { label: Role, name: role, widget: string }
+              - { label: Organisation, name: organization, widget: string }
+              - { label: Period, name: period, widget: string }
+              - { label: Description, name: summary, widget: text }
+              - { label: Visible, name: visible, widget: boolean, default: false }
+              - { label: Order, name: order, widget: number, value_type: int, min: 0 }
+          - { label: Education heading, name: educationTitle, widget: string }
+          - label: Education
+            name: education
+            widget: list
+            summary: "{{fields.qualification}}"
+            fields:
+              - { label: Qualification, name: qualification, widget: string }
+              - { label: Institution, name: institution, widget: string }
+              - { label: Period, name: period, widget: string }
+              - { label: Visible, name: visible, widget: boolean, default: false }
+              - { label: Order, name: order, widget: number, value_type: int, min: 0 }
+          - { label: Languages heading, name: languagesTitle, widget: string }
+          - label: Languages
+            name: languages
+            widget: list
+            summary: "{{fields.language}}"
+            fields:
+              - { label: Language, name: language, widget: string }
+              - { label: Level, name: level, widget: string }
+              - { label: Visible, name: visible, widget: boolean, default: false }
+              - { label: Order, name: order, widget: number, value_type: int, min: 0 }
+      - label: Nautic Development
+        name: nautic
+        widget: object
+        fields:
+          - { label: Eyebrow, name: eyebrow, widget: string }
+          - { label: Title, name: title, widget: string }
+          - { label: Intro, name: intro, widget: text }
+          - { label: Focus heading, name: focusTitle, widget: string }
+          - label: Focus cards
+            name: focus
+            widget: list
+            summary: "{{fields.title}}"
+            fields:
+              - { label: Title, name: title, widget: string }
+              - { label: Text, name: body, widget: text }
+          - { label: Editorial note, name: note, widget: text }
+          - { label: Contact heading, name: contactTitle, widget: string }
+          - { label: Contact text, name: contactText, widget: text }
+          - { label: Feature image, name: featureImage, widget: image, required: false }
+          - { label: Feature image alternative text, name: featureImageAlt, widget: string, required: false }
+
+  - name: settings
+    label: Site settings
+    delete: false
+    publish: false
+    editor:
+      preview: false
+    files:
+      - label: Contact
+        name: contact
+        file: src/config/site.json
+        fields:
+          - { label: Contact email, name: contactEmail, widget: string }
+      - label: Navigation
+        name: navigation
+        file: src/config/spaces.json
+        fields:
+          - label: Destinations
+            name: spaces
+            widget: list
+            allow_add: false
+            allow_remove: false
+            summary: "{{fields.id}}"
+            fields:
+              - { label: ID, name: id, widget: select, options: [home, presentation, nautic-development] }
+              - { label: Kind, name: kind, widget: hidden }
+              - { label: Hash, name: hash, widget: string, required: false }
+              - { label: Visible, name: visible, widget: boolean }
+              - { label: Order, name: order, widget: number, value_type: int, min: 0 }
+      - label: Design
+        name: design
+        file: src/config/theme.json
+        fields:
+          - label: Font
+            name: fontFamily
+            widget: select
+            options:
+              - { label: Arial, value: "Arial, Helvetica, sans-serif" }
+              - { label: Georgia, value: "Georgia, 'Times New Roman', serif" }
+          - { label: Corner radius (px), name: radiusPx, widget: number, value_type: int, min: 0, max: 24 }
+          - { label: Base spacing (px), name: spacingPx, widget: number, value_type: int, min: 12, max: 40 }
+          - { label: Temporary mark, name: mark, widget: string }
+          - { label: Logo image, name: logoUrl, widget: image, required: false }
+          - label: Light theme
+            name: light
+            widget: object
+            fields:
+              - { label: Background, name: background, widget: color }
+              - { label: Text, name: text, widget: color }
+              - { label: Secondary text, name: muted, widget: color }
+              - { label: Surface, name: surface, widget: color }
+          - label: Dark theme
+            name: dark
+            widget: object
+            fields:
+              - { label: Background, name: background, widget: color }
+              - { label: Text, name: text, widget: color }
+              - { label: Secondary text, name: muted, widget: color }
+              - { label: Surface, name: surface, widget: color }

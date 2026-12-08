@@ -1,0 +1,19 @@
+{
+  "fontFamily": "Arial, Helvetica, sans-serif",
+  "radiusPx": 4,
+  "spacingPx": 24,
+  "mark": "↗",
+  "logoUrl": "",
+  "light": {
+    "background": "#FFFFFF",
+    "text": "#171717",
+    "muted": "#595959",
+    "surface": "#F2F2F2"
+  },
+  "dark": {
+    "background": "#141414",
+    "text": "#F5F5F5",
+    "muted": "#BDBDBD",
+    "surface": "#242424"
+  }
+}

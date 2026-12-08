@@ -1,4 +1,8 @@
-# Benjamin Champly — site de consulting
+# Champly.fr V0.2 — développement local
+
+La documentation de la version Astro est dans [README_V0.2_v1.0.md](README_V0.2_v1.0.md). Le texte ci-dessous décrit la V0.1 historique au commit `ffd80bea0ea2c11249dc4ad5dff7423a8eca8e57` et ne décrit pas l'état du site public ni le build de la branche V0.2.
+
+# Benjamin Champly — site de consulting (V0.1 historique)
 
 Site statique autonome, en français, sans installation ni dépendance externe.
 

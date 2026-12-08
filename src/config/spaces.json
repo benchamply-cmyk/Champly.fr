@@ -1,0 +1,23 @@
+{"spaces": [
+  {
+    "id": "home",
+    "kind": "hash",
+    "hash": "",
+    "visible": true,
+    "order": 0
+  },
+  {
+    "id": "presentation",
+    "kind": "hash",
+    "hash": "presentation",
+    "visible": true,
+    "order": 1
+  },
+  {
+    "id": "nautic-development",
+    "kind": "hash",
+    "hash": "nautic-development",
+    "visible": true,
+    "order": 2
+  }
+]}
