@@ -1,0 +1,99 @@
+{
+  "firstName": "Benjamin",
+  "lastName": "Champly",
+  "displayName": "Benjamin Champly",
+  "photo": "",
+  "photoAlt": {
+    "en": "",
+    "fr": "",
+    "es": ""
+  },
+  "signature": {
+    "en": "",
+    "fr": "",
+    "es": ""
+  },
+  "title": {
+    "en": "",
+    "fr": "",
+    "es": ""
+  },
+  "subtitle": {
+    "en": "",
+    "fr": "",
+    "es": ""
+  },
+  "shortBio": {
+    "en": "",
+    "fr": "",
+    "es": ""
+  },
+  "fullBio": {
+    "en": "",
+    "fr": "",
+    "es": ""
+  },
+  "location": {
+    "en": "",
+    "fr": "",
+    "es": ""
+  },
+  "mobility": {
+    "en": "",
+    "fr": "",
+    "es": ""
+  },
+  "spokenLanguages": [
+    {
+      "code": "en",
+      "level": {
+        "en": "",
+        "fr": "",
+        "es": ""
+      },
+      "visible": true
+    },
+    {
+      "code": "fr",
+      "level": {
+        "en": "",
+        "fr": "",
+        "es": ""
+      },
+      "visible": true
+    },
+    {
+      "code": "es",
+      "level": {
+        "en": "",
+        "fr": "",
+        "es": ""
+      },
+      "visible": true
+    }
+  ],
+  "education": [
+    {
+      "id": "management-masters",
+      "qualification": {
+        "en": "Master's degree in Management",
+        "fr": "Master en management",
+        "es": "Máster en Gestión Empresarial"
+      },
+      "institution": {
+        "en": "",
+        "fr": "",
+        "es": ""
+      },
+      "period": "",
+      "visible": true
+    }
+  ],
+  "cv": "",
+  "showPhoto": false,
+  "showLocation": false,
+  "showEducation": true,
+  "showLanguages": true,
+  "showCv": false,
+  "spaceVariants": []
+}

@@ -1,4 +1,8 @@
-# Benjamin Champly — site de consulting
+# Champly.fr — branche de revue V0.2
+
+La documentation actuelle de la version Astro est dans [README_V0.2_v1.2_2026-12-09.md](README_V0.2_v1.2_2026-12-09.md), avec la [recette v1.2](RECETTE_V0.2_v1.2_2026-12-09.md) et son [complément v1.3 après push](RECETTE_V0.2_v1.3_2026-12-09.md). Les versions [1.0](README_V0.2_v1.0.md) et [1.1](README_V0.2_v1.1_2026-12-09.md) restent conservées. Le texte ci-dessous décrit la V0.1 historique au commit `ffd80bea0ea2c11249dc4ad5dff7423a8eca8e57` et ne décrit pas le build de la branche V0.2.
+
+# Benjamin Champly — site de consulting (V0.1 historique)
 
 Site statique autonome, en français, sans installation ni dépendance externe.
 

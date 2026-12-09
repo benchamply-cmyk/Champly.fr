@@ -1,0 +1,110 @@
+{
+  "items": [
+    {
+      "id": "v01-roles",
+      "status": "draft",
+      "visible": false,
+      "order": 0,
+      "spaces": [
+        "presentation"
+      ],
+      "title": {
+        "en": "Project Manager · Product Owner · Scrum Master",
+        "fr": "Project Manager · Product Owner · Scrum Master",
+        "es": "Project Manager · Product Owner · Scrum Master"
+      },
+      "organization": "",
+      "showOrganization": false,
+      "sector": "",
+      "region": "",
+      "startDate": "",
+      "endDate": "",
+      "ongoing": false,
+      "context": {
+        "en": "Roles named on the V0.1 site, connecting vision, product priorities and IT teams.",
+        "fr": "Rôles cités dans la V0.1 pour relier vision, priorités produit et travail des équipes IT.",
+        "es": "Funciones citadas en la web V0.1 para conectar la visión, las prioridades de producto y los equipos de TI."
+      },
+      "responsibilities": {
+        "en": "",
+        "fr": "",
+        "es": ""
+      },
+      "expertiseIds": [],
+      "skillsAcquired": {
+        "en": "",
+        "fr": "",
+        "es": ""
+      },
+      "lessons": {
+        "en": "",
+        "fr": "",
+        "es": ""
+      },
+      "achievements": {
+        "en": "",
+        "fr": "",
+        "es": ""
+      },
+      "results": {
+        "en": "",
+        "fr": "",
+        "es": ""
+      },
+      "image": ""
+    },
+    {
+      "id": "healthcare-projects",
+      "status": "draft",
+      "visible": false,
+      "order": 1,
+      "spaces": [
+        "presentation"
+      ],
+      "title": {
+        "en": "Complex projects in healthcare",
+        "fr": "Projets complexes dans la santé",
+        "es": "Proyectos complejos en salud"
+      },
+      "organization": "",
+      "showOrganization": false,
+      "sector": "",
+      "region": "",
+      "startDate": "",
+      "endDate": "",
+      "ongoing": false,
+      "context": {
+        "en": "The V0.1 site mentions demanding, high-risk projects where coordination and anticipation matter.",
+        "fr": "La V0.1 évoque des projets exigeants et à risque où la coordination et l'anticipation comptent.",
+        "es": "La web V0.1 menciona proyectos exigentes y de riesgo en los que importan la coordinación y la anticipación."
+      },
+      "responsibilities": {
+        "en": "",
+        "fr": "",
+        "es": ""
+      },
+      "expertiseIds": [],
+      "skillsAcquired": {
+        "en": "",
+        "fr": "",
+        "es": ""
+      },
+      "lessons": {
+        "en": "",
+        "fr": "",
+        "es": ""
+      },
+      "achievements": {
+        "en": "",
+        "fr": "",
+        "es": ""
+      },
+      "results": {
+        "en": "",
+        "fr": "",
+        "es": ""
+      },
+      "image": ""
+    }
+  ]
+}

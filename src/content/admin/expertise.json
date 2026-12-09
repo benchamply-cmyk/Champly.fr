@@ -1,0 +1,358 @@
+{
+  "items": [
+    {
+      "id": "project-product-management",
+      "status": "published",
+      "visible": true,
+      "order": 10,
+      "spaces": [
+        "nautic-development"
+      ],
+      "title": {
+        "en": "Project & Product Management",
+        "fr": "Gestion de projets et de produits",
+        "es": "Gestión de proyectos y productos"
+      },
+      "category": "Project & Product Management",
+      "shortDescription": {
+        "en": "Turning strategic objectives into structured, actionable projects through effective planning, prioritisation and cross-functional coordination.",
+        "fr": "Transformer les objectifs stratégiques en projets structurés et opérationnels grâce à la planification, à la priorisation et à la coordination transverse.",
+        "es": "Transformar objetivos estratégicos en proyectos estructurados y ejecutables mediante la planificación, la priorización y la coordinación transversal."
+      },
+      "description": {
+        "en": "",
+        "fr": "",
+        "es": ""
+      },
+      "skills": {
+        "en": [
+          "Project planning & delivery",
+          "Agile & Scrum",
+          "Product ownership",
+          "Stakeholder management"
+        ],
+        "fr": [
+          "Planification et pilotage de projets",
+          "Agilité et Scrum",
+          "Product Ownership",
+          "Gestion des parties prenantes"
+        ],
+        "es": [
+          "Planificación y ejecución de proyectos",
+          "Agilidad y Scrum",
+          "Product Ownership",
+          "Gestión de partes interesadas"
+        ]
+      },
+      "methods": [],
+      "benefits": {
+        "en": "Bridging strategic objectives and operational execution.",
+        "fr": "Relier les objectifs stratégiques à leur mise en œuvre opérationnelle.",
+        "es": "Conectar los objetivos estratégicos con su ejecución operativa."
+      },
+      "icon": "workflow",
+      "image": "",
+      "featured": false,
+      "imageAlt": {
+        "en": "",
+        "fr": "",
+        "es": ""
+      }
+    },
+    {
+      "id": "business-development",
+      "status": "published",
+      "visible": true,
+      "order": 20,
+      "spaces": [
+        "nautic-development"
+      ],
+      "title": {
+        "en": "Business Development",
+        "fr": "Développement commercial",
+        "es": "Desarrollo de negocio"
+      },
+      "category": "Business Development",
+      "shortDescription": {
+        "en": "Identifying growth opportunities, understanding market needs and developing commercial initiatives aligned with business objectives.",
+        "fr": "Identifier les opportunités de croissance, comprendre les besoins du marché et développer des initiatives commerciales alignées sur les objectifs de l'entreprise.",
+        "es": "Identificar oportunidades de crecimiento, comprender las necesidades del mercado y desarrollar iniciativas comerciales alineadas con los objetivos empresariales."
+      },
+      "description": {
+        "en": "",
+        "fr": "",
+        "es": ""
+      },
+      "skills": {
+        "en": [
+          "Market analysis",
+          "Commercial strategy",
+          "Business opportunities",
+          "Partnership development"
+        ],
+        "fr": [
+          "Analyse de marché",
+          "Stratégie commerciale",
+          "Opportunités d'affaires",
+          "Développement de partenariats"
+        ],
+        "es": [
+          "Análisis de mercado",
+          "Estrategia comercial",
+          "Oportunidades de negocio",
+          "Desarrollo de alianzas"
+        ]
+      },
+      "methods": [],
+      "benefits": {
+        "en": "Connecting market opportunities with business capabilities.",
+        "fr": "Mettre en adéquation les opportunités du marché et les capacités de l'entreprise.",
+        "es": "Conectar las oportunidades del mercado con las capacidades empresariales."
+      },
+      "icon": "trending-up",
+      "image": "",
+      "featured": false,
+      "imageAlt": {
+        "en": "",
+        "fr": "",
+        "es": ""
+      }
+    },
+    {
+      "id": "international-operations",
+      "status": "published",
+      "visible": true,
+      "order": 30,
+      "spaces": [
+        "nautic-development"
+      ],
+      "title": {
+        "en": "International Operations",
+        "fr": "Opérations internationales",
+        "es": "Operaciones internacionales"
+      },
+      "category": "International Operations",
+      "shortDescription": {
+        "en": "Applying structured project management and multicultural collaboration to the coordination of activities across teams, functions and geographical locations.",
+        "fr": "Appliquer les méthodes de gestion de projet et la collaboration multiculturelle à la coordination d'activités entre équipes, fonctions et zones géographiques.",
+        "es": "Aplicar métodos estructurados de gestión de proyectos y colaboración multicultural a la coordinación de actividades entre equipos, funciones y ubicaciones geográficas."
+      },
+      "description": {
+        "en": "",
+        "fr": "",
+        "es": ""
+      },
+      "skills": {
+        "en": [
+          "Cross-functional coordination",
+          "International collaboration",
+          "Process optimisation",
+          "Operational planning"
+        ],
+        "fr": [
+          "Coordination transverse",
+          "Collaboration internationale",
+          "Optimisation des processus",
+          "Planification opérationnelle"
+        ],
+        "es": [
+          "Coordinación transversal",
+          "Colaboración internacional",
+          "Optimización de procesos",
+          "Planificación operativa"
+        ]
+      },
+      "methods": [],
+      "benefits": {
+        "en": "Supporting alignment across people, processes and locations.",
+        "fr": "Favoriser l'alignement entre les équipes, les processus et les implantations.",
+        "es": "Favorecer la coordinación entre personas, procesos y ubicaciones."
+      },
+      "icon": "compass",
+      "image": "",
+      "featured": false,
+      "imageAlt": {
+        "en": "",
+        "fr": "",
+        "es": ""
+      }
+    },
+    {
+      "id": "digital-transformation",
+      "status": "published",
+      "visible": true,
+      "order": 40,
+      "spaces": [
+        "nautic-development"
+      ],
+      "title": {
+        "en": "Digital Transformation",
+        "fr": "Transformation digitale",
+        "es": "Transformación digital"
+      },
+      "category": "Digital Transformation",
+      "shortDescription": {
+        "en": "Connecting business requirements with digital solutions to improve processes, user experience and organisational efficiency.",
+        "fr": "Relier les besoins métiers aux solutions digitales pour améliorer les processus, l'expérience utilisateur et l'efficacité organisationnelle.",
+        "es": "Conectar las necesidades del negocio con soluciones digitales para mejorar los procesos, la experiencia del usuario y la eficiencia organizativa."
+      },
+      "description": {
+        "en": "",
+        "fr": "",
+        "es": ""
+      },
+      "skills": {
+        "en": [
+          "Digital product development",
+          "Business requirements",
+          "Process automation",
+          "AI & digital tools"
+        ],
+        "fr": [
+          "Développement de produits digitaux",
+          "Analyse des besoins métiers",
+          "Automatisation des processus",
+          "IA et outils digitaux"
+        ],
+        "es": [
+          "Desarrollo de productos digitales",
+          "Requisitos de negocio",
+          "Automatización de procesos",
+          "IA y herramientas digitales"
+        ]
+      },
+      "methods": [],
+      "benefits": {
+        "en": "Making technology serve operational and business needs.",
+        "fr": "Mettre la technologie au service des besoins métiers et opérationnels.",
+        "es": "Poner la tecnología al servicio de las necesidades empresariales y operativas."
+      },
+      "icon": "monitor",
+      "image": "",
+      "featured": false,
+      "imageAlt": {
+        "en": "",
+        "fr": "",
+        "es": ""
+      }
+    },
+    {
+      "id": "communication-stakeholders",
+      "status": "published",
+      "visible": true,
+      "order": 50,
+      "spaces": [
+        "nautic-development"
+      ],
+      "title": {
+        "en": "Communication & Stakeholder Management",
+        "fr": "Communication et gestion des parties prenantes",
+        "es": "Comunicación y gestión de partes interesadas"
+      },
+      "category": "Communication & Stakeholder Management",
+      "shortDescription": {
+        "en": "Facilitating collaboration between business, technical and operational stakeholders through clear communication and shared objectives.",
+        "fr": "Faciliter la collaboration entre les acteurs métiers, techniques et opérationnels grâce à une communication claire et à des objectifs communs.",
+        "es": "Facilitar la colaboración entre los equipos de negocio, técnicos y operativos mediante una comunicación clara y objetivos compartidos."
+      },
+      "description": {
+        "en": "",
+        "fr": "",
+        "es": ""
+      },
+      "skills": {
+        "en": [
+          "Multicultural communication",
+          "Stakeholder alignment",
+          "Workshop facilitation",
+          "Cross-team collaboration"
+        ],
+        "fr": [
+          "Communication multiculturelle",
+          "Alignement des parties prenantes",
+          "Animation d'ateliers",
+          "Collaboration interéquipes"
+        ],
+        "es": [
+          "Comunicación multicultural",
+          "Alineación de partes interesadas",
+          "Facilitación de talleres",
+          "Colaboración entre equipos"
+        ]
+      },
+      "methods": [],
+      "benefits": {
+        "en": "Creating clarity and alignment across complex environments.",
+        "fr": "Créer de la clarté et de la cohérence dans des environnements complexes.",
+        "es": "Aportar claridad y alineación en entornos complejos."
+      },
+      "icon": "messages-square",
+      "image": "",
+      "featured": false,
+      "imageAlt": {
+        "en": "",
+        "fr": "",
+        "es": ""
+      }
+    },
+    {
+      "id": "strategy-performance",
+      "status": "published",
+      "visible": true,
+      "order": 60,
+      "spaces": [
+        "nautic-development"
+      ],
+      "title": {
+        "en": "Strategy & Performance",
+        "fr": "Stratégie et performance",
+        "es": "Estrategia y rendimiento"
+      },
+      "category": "Strategy & Performance",
+      "shortDescription": {
+        "en": "Structuring business challenges, prioritising initiatives and identifying opportunities for continuous improvement.",
+        "fr": "Structurer les problématiques de l'entreprise, prioriser les initiatives et identifier les opportunités d'amélioration continue.",
+        "es": "Estructurar los retos empresariales, priorizar iniciativas e identificar oportunidades de mejora continua."
+      },
+      "description": {
+        "en": "",
+        "fr": "",
+        "es": ""
+      },
+      "skills": {
+        "en": [
+          "Strategic analysis",
+          "KPI definition",
+          "Decision support",
+          "Continuous improvement"
+        ],
+        "fr": [
+          "Analyse stratégique",
+          "Définition des KPI",
+          "Aide à la décision",
+          "Amélioration continue"
+        ],
+        "es": [
+          "Análisis estratégico",
+          "Definición de KPI",
+          "Apoyo a la toma de decisiones",
+          "Mejora continua"
+        ]
+      },
+      "methods": [],
+      "benefits": {
+        "en": "Translating analysis into practical business decisions.",
+        "fr": "Transformer l'analyse en décisions concrètes pour l'entreprise.",
+        "es": "Transformar el análisis en decisiones empresariales concretas."
+      },
+      "icon": "chart-no-axes-combined",
+      "image": "",
+      "featured": false,
+      "imageAlt": {
+        "en": "",
+        "fr": "",
+        "es": ""
+      }
+    }
+  ]
+}

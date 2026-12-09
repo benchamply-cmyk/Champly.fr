@@ -1,0 +1,201 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+import NauticEditorial from "./NauticEditorial.astro";
+import spacesData from "../config/spaces.json";
+import siteData from "../config/site.json";
+import themeData from "../config/theme.json";
+import profileData from "../content/admin/profile.json";
+import editorialData from "../content/admin/nautic-editorial.json";
+import expertiseData from "../content/admin/expertise.json";
+import industryData from "../content/admin/industry-applications.json";
+import experienceData from "../content/admin/experience.json";
+import { siteSchema, spacesSchema, configSchema, themeSchema } from "../content/schema.mjs";
+import { profileSchema, nauticEditorialSchema, expertiseSchema, industrySchema, experienceSchema, publicItems } from "../content/admin-schema.mjs";
+
+const { locale, rawContent } = Astro.props;
+const content = siteSchema.parse(rawContent);
+const navigation = spacesSchema.parse(spacesData);
+const spaces = navigation.spaces
+  .filter((space) => space.visible && space.status === "published")
+  .sort((a, b) => a.order - b.order);
+const presentationVisible = spaces.some((space) => space.id === "presentation");
+const nauticVisible = spaces.some((space) => space.id === "nautic-development");
+const contact = configSchema.parse(siteData);
+const { contactEmail } = contact;
+const theme = themeSchema.parse(themeData);
+const { mark, logoUrl } = theme;
+const profile = profileSchema.parse(profileData);
+const presentationVariant = profile.spaceVariants.find((variant) => variant.space === "presentation");
+const presentationTitle = presentationVariant?.title[locale] || content.presentation.title;
+const presentationIntro = presentationVariant?.shortBio[locale] || profile.shortBio[locale] || content.presentation.intro;
+const editorial = nauticEditorialSchema.parse(editorialData);
+const expertise = expertiseSchema.parse(expertiseData);
+const industries = industrySchema.parse(industryData);
+const experience = experienceSchema.parse(experienceData);
+const profileSections = Object.fromEntries(content.presentation.sections.map((section) => [section.id, section]));
+const sectionStyle = (id) => "order:" + profileSections[id].order;
+const experiences = publicItems(experience, locale, "presentation");
+const education = profile.showEducation ? profile.education.filter((item) => item.visible && item.qualification[locale]) : [];
+const languages = profile.showLanguages ? profile.spokenLanguages.filter((item) => item.visible) : [];
+const languageNames = new Intl.DisplayNames([locale], { type: "language" });
+const path = locale === "en" ? "/" : "/" + locale + "/";
+const urlFor = (id) => {
+  const space = spaces.find((item) => item.id === id);
+  return space?.hash ? path + "#" + space.hash : path;
+};
+const labels = {
+  home: spaces.find((space) => space.id === "home")?.label[locale] || content.ui.home,
+  presentation: spaces.find((space) => space.id === "presentation")?.label[locale] || content.ui.presentation,
+  "nautic-development": spaces.find((space) => space.id === "nautic-development")?.label[locale] || content.ui.nautic,
+};
+---
+
+<BaseLayout locale={locale} content={content} visibleSpaceIds={spaces.map((space) => space.id)}>
+  <a class="skip-link" href="#main">{content.ui.skip}</a>
+  <header class="site-header">
+    <div class="shell header-inner">
+      <a class="brand" href={path} data-space-link="home" aria-label={content.ui.home}>
+        <span class="brand-mark" aria-hidden="true">
+          {theme.logoLight || theme.logoDark
+            ? <><img class="logo-for-light" src={theme.logoLight || theme.logoDark || logoUrl} alt="" /><img class="logo-for-dark" src={theme.logoDark || theme.logoLight || logoUrl} alt="" /></>
+            : logoUrl || theme.logoAlt ? <img src={logoUrl || theme.logoAlt} alt="" /> : mark}
+        </span>
+        <span>{theme.brandName}</span>
+      </a>
+      <nav class="desktop-nav" aria-label={content.ui.menu}>
+        {spaces.filter((space) => space.inMenu).map((space) => (
+          <a href={urlFor(space.id)} data-space-link={space.id} data-show-desktop={String(space.desktop)}>{labels[space.id]}</a>
+        ))}
+      </nav>
+      <div class="header-tools">
+        <nav class="language-switch" aria-label={content.ui.language}>
+          <a href="/" data-locale-link="en" lang="en" aria-current={locale === "en" ? "true" : undefined}>EN</a>
+          <a href="/fr/" data-locale-link="fr" lang="fr" aria-current={locale === "fr" ? "true" : undefined}>FR</a>
+          <a href="/es/" data-locale-link="es" lang="es" aria-current={locale === "es" ? "true" : undefined}>ES</a>
+        </nav>
+        {theme.showThemeToggle && <button class="theme-button" type="button" data-theme-button aria-label={content.ui.theme} title={content.ui.theme}>
+          <span aria-hidden="true">◐</span>
+        </button>}
+      </div>
+      <details class="mobile-menu">
+        <summary>{content.ui.menu}<span aria-hidden="true">+</span></summary>
+        <nav aria-label={content.ui.menu}>
+          {spaces.filter((space) => space.inMenu).map((space) => (
+            <a href={urlFor(space.id)} data-space-link={space.id} data-show-mobile={String(space.mobile)} data-show-tablet={String(space.tablet)}>{labels[space.id]}</a>
+          ))}
+        </nav>
+      </details>
+    </div>
+  </header>
+
+  <main id="main" tabindex="-1">
+    <section class="view home-view" id="home" data-view="home" aria-labelledby="home-title">
+      <div class="shell home-grid">
+        <div class="home-copy">
+          <p class="eyebrow">{content.home.eyebrow}</p>
+          <h1 id="home-title">{content.home.title}<span class="period">.</span></h1>
+          <p class="lead">{content.home.intro}</p>
+          <div class="home-links">
+            {presentationVisible && spaces.find((space) => space.id === "presentation")?.inPortal && <a class="destination" href={urlFor("presentation")} data-space-link="presentation">
+              <span class="destination-index">01 /</span>
+              <span><strong>{content.ui.presentation}</strong><small>{content.home.presentationDescription}</small></span>
+              <span class="arrow" aria-hidden="true">↗</span>
+            </a>}
+            {nauticVisible && spaces.find((space) => space.id === "nautic-development")?.inPortal && <a class="destination" href={urlFor("nautic-development")} data-space-link="nautic-development">
+              <span class="destination-index">02 /</span>
+              <span><strong>{content.ui.nautic}</strong><small>{content.home.nauticDescription}</small></span>
+              <span class="arrow" aria-hidden="true">↗</span>
+            </a>}
+          </div>
+        </div>
+        <div class="visual" role="img" aria-label={content.home.visualLabel}>
+          {content.home.visualImage || theme.heroImages[0]
+            ? <img class="visual-image" src={content.home.visualImage || theme.heroImages[0]} alt="" />
+            : <>
+                <span class="visual-orbit orbit-one"></span>
+                <span class="visual-orbit orbit-two"></span>
+                <span class="visual-axis axis-one"></span>
+                <span class="visual-axis axis-two"></span>
+                <span class="visual-core">{mark}</span>
+              </>
+          }
+        </div>
+      </div>
+    </section>
+
+    {presentationVisible && <section class="view profile-view" id="presentation" data-view="presentation" aria-labelledby="presentation-title">
+      <div class="shell">
+        <a class="back-link" href={path} data-space-link="home">← {content.ui.back}</a>
+        <div class="view-intro">
+          <p class="eyebrow">{content.presentation.eyebrow}</p>
+          <h1 id="presentation-title" tabindex="-1">{presentationTitle}</h1>
+          <p class="lead">{presentationIntro}</p>
+        </div>
+        <div class="profile-sections">
+          {profileSections.pillars.visible && (
+            <section class="content-section" id="expertises" style={sectionStyle("pillars")} aria-labelledby="pillars-title">
+              <div class="section-heading"><span class="index">{String(profileSections.pillars.order + 1).padStart(2, "0")} /</span><h2 id="pillars-title">{content.presentation.pillarsTitle}</h2></div>
+              <div class="card-grid">
+                {content.presentation.pillars.map((pillar, index) => (
+                  <article class="card"><span class="card-number">{String(index + 1).padStart(2, "0")}</span><h3>{pillar.title}</h3><p>{pillar.body}</p></article>
+                ))}
+              </div>
+            </section>
+          )}
+          {profileSections.method.visible && (
+            <section class="content-section" id="methode" style={sectionStyle("method")} aria-labelledby="method-title">
+              <div class="section-heading"><span class="index">{String(profileSections.method.order + 1).padStart(2, "0")} /</span><h2 id="method-title">{content.presentation.methodTitle}</h2></div>
+              <ol class="method-list">
+                {content.presentation.method.map((step) => <li>{step}</li>)}
+              </ol>
+            </section>
+          )}
+          {profileSections.opportunities.visible && (
+            <section class="content-section opportunity" id="parcours" style={sectionStyle("opportunities")} aria-labelledby="opportunity-title">
+              <div class="section-heading"><span class="index">{String(profileSections.opportunities.order + 1).padStart(2, "0")} /</span><h2 id="opportunity-title">{content.presentation.availabilityTitle}</h2></div>
+              <p>{content.presentation.availability}</p>
+            </section>
+          )}
+          {profileSections.experience.visible && experiences.length > 0 && (
+            <section class="content-section" style={sectionStyle("experience")} aria-labelledby="experience-title">
+              <div class="section-heading"><span class="index">{String(profileSections.experience.order + 1).padStart(2, "0")} /</span><h2 id="experience-title">{content.presentation.experienceTitle}</h2></div>
+              <div class="record-list">
+                {experiences.map((item) => <article><h3>{item.title[locale]}</h3>{item.showOrganization && item.organization && <p>{item.organization}</p>}{item.context[locale] && <p>{item.context[locale]}</p>}</article>)}
+              </div>
+            </section>
+          )}
+          {profileSections.education.visible && education.length > 0 && (
+            <section class="content-section" style={sectionStyle("education")} aria-labelledby="education-title">
+              <div class="section-heading"><span class="index">{String(profileSections.education.order + 1).padStart(2, "0")} /</span><h2 id="education-title">{content.presentation.educationTitle}</h2></div>
+              <div class="record-list">
+                {education.map((item) => <article><h3>{item.qualification[locale]}</h3>{item.institution[locale] && <p>{item.institution[locale]}</p>}{item.period && <p>{item.period}</p>}</article>)}
+              </div>
+            </section>
+          )}
+          {profileSections.languages.visible && languages.length > 0 && (
+            <section class="content-section" style={sectionStyle("languages")} aria-labelledby="languages-title">
+              <div class="section-heading"><span class="index">{String(profileSections.languages.order + 1).padStart(2, "0")} /</span><h2 id="languages-title">{content.presentation.languagesTitle}</h2></div>
+              <div class="record-list">
+                {languages.map((item) => <article><h3>{languageNames.of(item.code)}</h3>{item.level[locale] && <p>{item.level[locale]}</p>}</article>)}
+              </div>
+            </section>
+          )}
+          {profileSections.contact.visible && contact.showEmail && (
+            <section class="contact-panel" id="contact" style={sectionStyle("contact")} aria-labelledby="profile-contact-title">
+              <div><p class="eyebrow">{content.ui.contact}</p><h2 id="profile-contact-title">{content.presentation.contactTitle}</h2><p>{content.presentation.contactText}</p></div>
+              <a class="outline-button" href={"mailto:" + contactEmail}>{content.ui.email}<span aria-hidden="true">↗</span></a>
+            </section>
+          )}
+        </div>
+      </div>
+    </section>}
+
+    {nauticVisible && <NauticEditorial locale={locale} path={path} ui={content.ui} profile={profile} editorial={editorial} expertise={expertise} industries={industries} sections={navigation.sections} contact={contact} />}
+  </main>
+  <footer class="site-footer">
+    <div class="shell footer-inner">
+      <span>© {new Date().getFullYear()} {theme.brandName}</span>
+      <span>{theme.signature[locale] || content.ui.footer}</span>
+    </div>
+  </footer>
+</BaseLayout>

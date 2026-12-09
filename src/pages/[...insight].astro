@@ -1,0 +1,49 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+import MarkdownIt from "markdown-it";
+import rawInsights from "../content/admin/insights.json";
+import en from "../content/site.en.json";
+import fr from "../content/site.fr.json";
+import es from "../content/site.es.json";
+import { insightsSchema } from "../content/admin-schema.mjs";
+import { siteSchema } from "../content/schema.mjs";
+
+const pages = { en: siteSchema.parse(en), fr: siteSchema.parse(fr), es: siteSchema.parse(es) };
+const complete = (item, locale) => item.title[locale]?.trim() && item.summary[locale]?.trim() && item.body[locale]?.trim();
+export function getStaticPaths() {
+  const insights = insightsSchema.parse(rawInsights).items;
+  const complete = (item, locale) => item.title[locale]?.trim() && item.summary[locale]?.trim() && item.body[locale]?.trim();
+  return insights.filter((item) => item.status === "published" && item.visible && item.publishedAt)
+    .flatMap((item) => ["en", "fr", "es"].filter((locale) => complete(item, locale)).map((locale) => ({
+      params: { insight: (locale === "en" ? "" : locale + "/") + "insights/" + item.slug },
+      props: { item, locale },
+    })));
+}
+
+const { item, locale } = Astro.props;
+const pathFor = (code) => (code === "en" ? "/" : "/" + code + "/") + "insights/" + item.slug + "/";
+const alternatePaths = Object.fromEntries(["en", "fr", "es"].filter((code) => complete(item, code)).map((code) => [code, pathFor(code)]));
+const content = { meta: { title: item.seoTitle[locale] || item.title[locale], description: item.seoDescription[locale] || item.summary[locale] } };
+const markdown = new MarkdownIt({ html: false, linkify: false, typographer: false });
+markdown.validateLink = (url) => /^(https?:\/\/|mailto:|\/(?!\/)|#)/i.test(url);
+const body = markdown.render(item.body[locale]);
+const site = pages[locale];
+---
+
+<BaseLayout locale={locale} content={content} visibleSpaceIds={[]} canonicalPath={pathFor(locale)} alternatePaths={alternatePaths}>
+  <a class="skip-link" href="#article">{site.ui.skip}</a>
+  <main class="article-shell" id="article" tabindex="-1">
+    <nav class="article-nav">
+      <a href={(locale === "en" ? "/" : "/" + locale + "/") + "#nautic-development"}>← {site.ui.back}</a>
+      <div>{Object.entries(alternatePaths).map(([code, path]) => <a href={path} lang={code} aria-current={code === locale ? "page" : undefined}>{code.toUpperCase()}</a>)}</div>
+    </nav>
+    <article>
+      {item.category && <p class="eyebrow">{item.category}</p>}
+      <h1>{item.title[locale]}</h1>
+      {item.subtitle[locale] && <p class="lead">{item.subtitle[locale]}</p>}
+      {item.image && <img class="article-image" src={item.image} alt={item.imageAlt[locale]} />}
+      <p class="article-summary">{item.summary[locale]}</p>
+      <div class="article-body" set:html={body}></div>
+    </article>
+  </main>
+</BaseLayout>

@@ -1,0 +1,107 @@
+{
+  "locale": "en",
+  "editorialStatus": "proposed",
+  "meta": {
+    "title": "Benjamin Champly — Projects, business and digital",
+    "description": "Professional profile in project management, business development and digital transformation, with an international outlook."
+  },
+  "ui": {
+    "skip": "Skip to content",
+    "menu": "Menu",
+    "home": "Home",
+    "presentation": "Profile",
+    "nautic": "Nautic Development",
+    "contact": "Contact",
+    "theme": "Change colour theme",
+    "light": "Light",
+    "dark": "Dark",
+    "language": "Language",
+    "back": "Back to portal",
+    "email": "Write an email",
+    "footer": "Projects · Business · Digital"
+  },
+  "home": {
+    "eyebrow": "A modular professional space",
+    "title": "Benjamin Champly",
+    "intro": "Projects, business and digital. A personal space for work across sectors and borders.",
+    "presentationDescription": "Project, product and business development.",
+    "nauticDescription": "International projects and operations, with a focus on yachting.",
+    "visualLabel": "Explore the different directions",
+    "visualImage": ""
+  },
+  "presentation": {
+    "eyebrow": "Professional profile",
+    "title": "Connecting plans, people and delivery.",
+    "intro": "A background connecting business and IT, with international experience including Spain. Across project, product and business development, the focus is on clear priorities, team coordination and practical progress.",
+    "pillarsTitle": "Areas of work",
+    "pillars": [
+      {
+        "title": "Project management",
+        "body": "Scope, priorities, risks and coordination from planning through delivery."
+      },
+      {
+        "title": "Product management and digital",
+        "body": "Turning business needs into product priorities and connecting teams through agile ways of working, including Scrum."
+      },
+      {
+        "title": "Business development",
+        "body": "Clarifying an offer, identifying opportunities and organising next steps."
+      },
+      {
+        "title": "Communication",
+        "body": "Making messages and decisions clear across teams and partners."
+      }
+    ],
+    "methodTitle": "A practical way of working",
+    "method": [
+      "Understand the context and the goal.",
+      "Set priorities and responsibilities.",
+      "Coordinate progress and resolve obstacles.",
+      "Review, adjust and share what has been learned."
+    ],
+    "availabilityTitle": "Opportunities",
+    "availability": "Open to career opportunities and consulting assignments, including international work.",
+    "contactTitle": "Start a conversation",
+    "contactText": "Share the context and the challenge. We can then discuss the appropriate next step.",
+    "sections": [
+      {
+        "id": "pillars",
+        "visible": true,
+        "order": 0
+      },
+      {
+        "id": "method",
+        "visible": true,
+        "order": 1
+      },
+      {
+        "id": "opportunities",
+        "visible": true,
+        "order": 2
+      },
+      {
+        "id": "experience",
+        "visible": false,
+        "order": 3
+      },
+      {
+        "id": "education",
+        "visible": false,
+        "order": 4
+      },
+      {
+        "id": "languages",
+        "visible": false,
+        "order": 5
+      },
+      {
+        "id": "contact",
+        "visible": true,
+        "order": 6
+      }
+    ],
+    "experienceTitle": "Experience",
+    "educationTitle": "Education",
+    "languagesTitle": "Languages"
+  }
+}

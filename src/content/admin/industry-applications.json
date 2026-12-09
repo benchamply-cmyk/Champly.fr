@@ -1,0 +1,403 @@
+{
+  "items": [
+    {
+      "id": "fleet-base-operations",
+      "status": "published",
+      "visible": true,
+      "order": 10,
+      "spaces": [
+        "nautic-development"
+      ],
+      "sector": {
+        "en": "",
+        "fr": "",
+        "es": ""
+      },
+      "title": {
+        "en": "Fleet & Base Operations",
+        "fr": "Opérations de flotte et de bases nautiques",
+        "es": "Operaciones de flotas y bases náuticas"
+      },
+      "description": {
+        "en": "Supporting operational coordination, process improvement and collaboration across international charter bases and fleet management teams.",
+        "fr": "Accompagner la coordination opérationnelle, l'amélioration des processus et la collaboration entre les bases de location internationales et les équipes de gestion de flotte.",
+        "es": "Apoyar la coordinación operativa, la mejora de procesos y la colaboración entre bases internacionales de chárter y equipos de gestión de flotas."
+      },
+      "challenges": {
+        "en": "",
+        "fr": "",
+        "es": ""
+      },
+      "expertiseIds": [],
+      "applications": {
+        "en": "",
+        "fr": "",
+        "es": ""
+      },
+      "contributions": {
+        "en": [
+          "Operational workflows",
+          "Resource coordination",
+          "Reporting",
+          "Process standardisation"
+        ],
+        "fr": [
+          "Processus opérationnels",
+          "Coordination des ressources",
+          "Reporting",
+          "Standardisation des processus"
+        ],
+        "es": [
+          "Flujos operativos",
+          "Coordinación de recursos",
+          "Informes de gestión",
+          "Estandarización de procesos"
+        ]
+      },
+      "benefits": {
+        "en": "",
+        "fr": "",
+        "es": ""
+      },
+      "image": "",
+      "imageAlt": {
+        "en": "",
+        "fr": "",
+        "es": ""
+      }
+    },
+    {
+      "id": "commercial-market-development",
+      "status": "published",
+      "visible": true,
+      "order": 20,
+      "spaces": [
+        "nautic-development"
+      ],
+      "sector": {
+        "en": "",
+        "fr": "",
+        "es": ""
+      },
+      "title": {
+        "en": "Commercial & Market Development",
+        "fr": "Développement commercial et marchés",
+        "es": "Desarrollo comercial y de mercados"
+      },
+      "description": {
+        "en": "Contributing to the identification of growth opportunities, development of partnerships and improvement of commercial processes across charter, brokerage and related activities.",
+        "fr": "Contribuer à l'identification des opportunités de croissance, au développement de partenariats et à l'amélioration des processus commerciaux dans la location, le courtage nautique et les activités connexes.",
+        "es": "Contribuir a identificar oportunidades de crecimiento, desarrollar alianzas y mejorar los procesos comerciales en el chárter, la intermediación náutica y las actividades relacionadas."
+      },
+      "challenges": {
+        "en": "",
+        "fr": "",
+        "es": ""
+      },
+      "expertiseIds": [],
+      "applications": {
+        "en": "",
+        "fr": "",
+        "es": ""
+      },
+      "contributions": {
+        "en": [
+          "Market research",
+          "Commercial strategy",
+          "Partnerships",
+          "Lead management"
+        ],
+        "fr": [
+          "Études de marché",
+          "Stratégie commerciale",
+          "Partenariats",
+          "Gestion des prospects"
+        ],
+        "es": [
+          "Investigación de mercados",
+          "Estrategia comercial",
+          "Alianzas",
+          "Gestión de clientes potenciales"
+        ]
+      },
+      "benefits": {
+        "en": "",
+        "fr": "",
+        "es": ""
+      },
+      "image": "",
+      "imageAlt": {
+        "en": "",
+        "fr": "",
+        "es": ""
+      }
+    },
+    {
+      "id": "digitalisation-automation",
+      "status": "published",
+      "visible": true,
+      "order": 30,
+      "spaces": [
+        "nautic-development"
+      ],
+      "sector": {
+        "en": "",
+        "fr": "",
+        "es": ""
+      },
+      "title": {
+        "en": "Digitalisation & Automation",
+        "fr": "Digitalisation et automatisation",
+        "es": "Digitalización y automatización"
+      },
+      "description": {
+        "en": "Applying digital project management and business process expertise to support more efficient, connected and user-friendly maritime businesses.",
+        "fr": "Mobiliser les compétences en gestion de projets digitaux et en processus métiers pour accompagner des entreprises maritimes plus efficaces, connectées et centrées sur leurs utilisateurs.",
+        "es": "Aplicar competencias en gestión de proyectos digitales y procesos de negocio para contribuir a empresas marítimas más eficientes, conectadas y orientadas a sus usuarios."
+      },
+      "challenges": {
+        "en": "",
+        "fr": "",
+        "es": ""
+      },
+      "expertiseIds": [],
+      "applications": {
+        "en": "",
+        "fr": "",
+        "es": ""
+      },
+      "contributions": {
+        "en": [
+          "CRM",
+          "Business applications",
+          "Automation",
+          "AI integration",
+          "Digital customer journeys"
+        ],
+        "fr": [
+          "CRM",
+          "Applications métiers",
+          "Automatisation",
+          "Intégration de l'IA",
+          "Parcours clients digitaux"
+        ],
+        "es": [
+          "CRM",
+          "Aplicaciones empresariales",
+          "Automatización",
+          "Integración de IA",
+          "Experiencias digitales del cliente"
+        ]
+      },
+      "benefits": {
+        "en": "",
+        "fr": "",
+        "es": ""
+      },
+      "image": "",
+      "imageAlt": {
+        "en": "",
+        "fr": "",
+        "es": ""
+      }
+    },
+    {
+      "id": "international-project-coordination",
+      "status": "published",
+      "visible": true,
+      "order": 40,
+      "spaces": [
+        "nautic-development"
+      ],
+      "sector": {
+        "en": "",
+        "fr": "",
+        "es": ""
+      },
+      "title": {
+        "en": "International Project Coordination",
+        "fr": "Coordination de projets internationaux",
+        "es": "Coordinación de proyectos internacionales"
+      },
+      "description": {
+        "en": "Bringing structured project management and stakeholder coordination to initiatives involving multiple locations, teams and business partners.",
+        "fr": "Apporter une gestion de projet structurée et une coordination des parties prenantes aux initiatives impliquant plusieurs implantations, équipes et partenaires commerciaux.",
+        "es": "Aportar una gestión estructurada de proyectos y coordinación de partes interesadas a iniciativas que involucren distintas ubicaciones, equipos y socios comerciales."
+      },
+      "challenges": {
+        "en": "",
+        "fr": "",
+        "es": ""
+      },
+      "expertiseIds": [],
+      "applications": {
+        "en": "",
+        "fr": "",
+        "es": ""
+      },
+      "contributions": {
+        "en": [
+          "Project planning",
+          "Logistics coordination",
+          "Stakeholder alignment",
+          "International collaboration"
+        ],
+        "fr": [
+          "Planification de projets",
+          "Coordination logistique",
+          "Alignement des parties prenantes",
+          "Collaboration internationale"
+        ],
+        "es": [
+          "Planificación de proyectos",
+          "Coordinación logística",
+          "Alineación de partes interesadas",
+          "Colaboración internacional"
+        ]
+      },
+      "benefits": {
+        "en": "",
+        "fr": "",
+        "es": ""
+      },
+      "image": "",
+      "imageAlt": {
+        "en": "",
+        "fr": "",
+        "es": ""
+      }
+    },
+    {
+      "id": "customer-experience",
+      "status": "published",
+      "visible": true,
+      "order": 50,
+      "spaces": [
+        "nautic-development"
+      ],
+      "sector": {
+        "en": "",
+        "fr": "",
+        "es": ""
+      },
+      "title": {
+        "en": "Customer Experience & Service Development",
+        "fr": "Expérience client et développement de services",
+        "es": "Experiencia del cliente y desarrollo de servicios"
+      },
+      "description": {
+        "en": "Contributing to the improvement of customer journeys and service offerings through a combination of business analysis, digital tools and operational coordination.",
+        "fr": "Contribuer à l'amélioration des parcours clients et des offres de services en combinant analyse métier, outils digitaux et coordination opérationnelle.",
+        "es": "Contribuir a mejorar la experiencia del cliente y la oferta de servicios combinando análisis de negocio, herramientas digitales y coordinación operativa."
+      },
+      "challenges": {
+        "en": "",
+        "fr": "",
+        "es": ""
+      },
+      "expertiseIds": [],
+      "applications": {
+        "en": "",
+        "fr": "",
+        "es": ""
+      },
+      "contributions": {
+        "en": [
+          "Customer journeys",
+          "Service design",
+          "Feedback analysis",
+          "Digital touchpoints"
+        ],
+        "fr": [
+          "Parcours clients",
+          "Conception de services",
+          "Analyse des retours clients",
+          "Points de contact digitaux"
+        ],
+        "es": [
+          "Recorridos del cliente",
+          "Diseño de servicios",
+          "Análisis de opiniones",
+          "Puntos de contacto digitales"
+        ]
+      },
+      "benefits": {
+        "en": "",
+        "fr": "",
+        "es": ""
+      },
+      "image": "",
+      "imageAlt": {
+        "en": "",
+        "fr": "",
+        "es": ""
+      }
+    },
+    {
+      "id": "strategic-development-innovation",
+      "status": "published",
+      "visible": true,
+      "order": 60,
+      "spaces": [
+        "nautic-development"
+      ],
+      "sector": {
+        "en": "",
+        "fr": "",
+        "es": ""
+      },
+      "title": {
+        "en": "Strategic Development & Innovation",
+        "fr": "Développement stratégique et innovation",
+        "es": "Desarrollo estratégico e innovación"
+      },
+      "description": {
+        "en": "Exploring opportunities for business growth, operational improvement and innovation within international yachting and maritime environments.",
+        "fr": "Explorer les opportunités de croissance, d'amélioration opérationnelle et d'innovation dans les environnements internationaux du yachting et du secteur maritime.",
+        "es": "Explorar oportunidades de crecimiento empresarial, mejora operativa e innovación en entornos internacionales del sector náutico y marítimo."
+      },
+      "challenges": {
+        "en": "",
+        "fr": "",
+        "es": ""
+      },
+      "expertiseIds": [],
+      "applications": {
+        "en": "",
+        "fr": "",
+        "es": ""
+      },
+      "contributions": {
+        "en": [
+          "Business models",
+          "Strategic analysis",
+          "Innovation projects",
+          "New opportunities"
+        ],
+        "fr": [
+          "Modèles économiques",
+          "Analyse stratégique",
+          "Projets d'innovation",
+          "Nouvelles opportunités"
+        ],
+        "es": [
+          "Modelos de negocio",
+          "Análisis estratégico",
+          "Proyectos de innovación",
+          "Nuevas oportunidades"
+        ]
+      },
+      "benefits": {
+        "en": "",
+        "fr": "",
+        "es": ""
+      },
+      "image": "",
+      "imageAlt": {
+        "en": "",
+        "fr": "",
+        "es": ""
+      }
+    }
+  ]
+}

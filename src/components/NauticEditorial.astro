@@ -1,0 +1,94 @@
+---
+import { publicItems } from "../content/admin-schema.mjs";
+
+const { locale, path, ui, profile, editorial, expertise, industries, sections, contact } = Astro.props;
+const byId = Object.fromEntries(sections.filter((section) => section.space === "nautic-development").map((section) => [section.id, section]));
+const enabled = (id) => byId[id]?.visible === true;
+const position = (id) => `order: ${byId[id]?.order ?? 0}`;
+const skills = publicItems(expertise, locale, "nautic-development");
+const applications = publicItems(industries, locale, "nautic-development");
+const targetId = { expertise: "nautic-expertise", contact: "nautic-contact" };
+const targetReady = (target) => target === "expertise"
+  ? enabled("expertise") && skills.length > 0
+  : enabled("contact") && (contact.showEmail || contact.formEnabled);
+const intro = editorial.hero;
+const profileCopy = editorial.professionalProfile;
+const expertiseCopy = editorial.expertiseHeader;
+const industryCopy = editorial.industryHeader;
+---
+
+<section class="view nautic-view" id="nautic-development" data-view="nautic-development" aria-labelledby="nautic-title">
+  <div class="shell">
+    <a class="back-link" href={path} data-space-link="home">← {ui.back}</a>
+    <div class="nautic-sections">
+      {enabled("hero") ? <section class="nautic-hero" style={position("hero")} aria-labelledby="nautic-title">
+        <p class="eyebrow">{intro.tagline[locale]}</p>
+        <p class="nautic-name">{profile.displayName}</p>
+        <h1 id="nautic-title" tabindex="-1">{intro.headline[locale].map((line) => <span>{line}</span>)}</h1>
+        <p class="lead">{intro.subtitle[locale]}</p>
+        <p>{intro.description[locale]}</p>
+        <div class="nautic-actions">
+          {[intro.primaryCTA, intro.secondaryCTA].filter((action) => targetReady(action.targetSection)).map((action) =>
+            <a class="outline-button" href={path + "#nautic-development"} data-nautic-target={targetId[action.targetSection]}>{action.label[locale]}<span aria-hidden="true">↗</span></a>
+          )}
+        </div>
+        <div class="nautic-highlights">
+          {intro.highlights.map((item) => <div><strong>{item.title[locale]}</strong><span>{item.description[locale]}</span></div>)}
+        </div>
+      </section> : <h1 id="nautic-title" class="visually-hidden" tabindex="-1">{ui.nautic}</h1>}
+
+      {enabled("professional-profile") && <section class="content-section nautical-profile" style={position("professional-profile")} aria-labelledby="nautic-profile-title">
+        <p class="eyebrow">{profileCopy.sectionTitle[locale]}</p>
+        <h2 id="nautic-profile-title">{profileCopy.headline[locale]}</h2>
+        <div class="nautic-prose">{profileCopy.paragraphs[locale].map((paragraph) => <p>{paragraph}</p>)}</div>
+        {profile.showPhoto && profile.photo && <img class="nautic-photo" src={profile.photo} alt={profile.photoAlt[locale]} />}
+        <div class="nautic-highlights profile-highlights">
+          {profileCopy.highlights.map((item) => <div><strong>{item.title[locale]}</strong><span>{item.description[locale]}</span></div>)}
+        </div>
+      </section>}
+
+      {enabled("expertise") && skills.length > 0 && <section class="content-section" id="nautic-expertise" style={position("expertise")} tabindex="-1" aria-labelledby="nautic-expertise-title">
+        <h2 class="eyebrow" id="nautic-expertise-title">{expertiseCopy.sectionTitle[locale]}</h2>
+        <div class="nautic-card-grid">
+          {skills.map((item, index) => <details class="nautic-card">
+            <summary><span class="card-number">{String(index + 1).padStart(2, "0")}</span><span><strong class="nautic-card-title">{item.title[locale]}</strong><span class="nautic-card-summary">{item.shortDescription[locale]}</span></span><span aria-hidden="true">+</span></summary>
+            <div class="nautic-card-more">
+              {item.image && <img src={item.image} alt={item.imageAlt[locale]} />}
+              {item.skills[locale]?.length > 0 && <ul>{item.skills[locale].map((skill) => <li>{skill}</li>)}</ul>}
+              {item.benefits[locale] && <p><strong>{expertiseCopy.valueLabel[locale]}:</strong> {item.benefits[locale]}</p>}
+            </div>
+          </details>)}
+        </div>
+      </section>}
+
+      {enabled("industry-applications") && applications.length > 0 && <section class="content-section" id="nautic-industry" style={position("industry-applications")} aria-labelledby="nautic-industry-title">
+        <p class="eyebrow">{industryCopy.sectionTitle[locale]}</p>
+        <h2 id="nautic-industry-title">{industryCopy.headline[locale]}</h2>
+        <div class="nautic-prose">{industryCopy.paragraphs[locale].map((paragraph) => <p>{paragraph}</p>)}</div>
+        <h3 class="contributions-heading">{industryCopy.contributionsLabel[locale]}</h3>
+        <div class="nautic-card-grid">
+          {applications.map((item, index) => <article class="nautic-card">
+            <span class="card-number">{String(index + 1).padStart(2, "0")}</span>
+            {item.image && <img src={item.image} alt={item.imageAlt[locale]} />}
+            <h3>{item.title[locale]}</h3>
+            <p>{item.description[locale]}</p>
+            {item.contributions[locale]?.length > 0 && <ul>{item.contributions[locale].map((contribution) => <li>{contribution}</li>)}</ul>}
+          </article>)}
+        </div>
+      </section>}
+
+      {enabled("contact") && (contact.showEmail || contact.formEnabled) && <section class="contact-panel" id="nautic-contact" style={position("contact")} tabindex="-1" aria-labelledby="nautic-contact-title">
+        <div><p class="eyebrow">{ui.contact}</p><h2 id="nautic-contact-title">{contact.title[locale] || ui.contact}</h2>{contact.text[locale] && <p>{contact.text[locale]}</p>}</div>
+        {contact.showEmail && <a class="outline-button" href={"mailto:" + contact.contactEmail}>{contact.emailLabel[locale] || ui.email}<span aria-hidden="true">↗</span></a>}
+        {contact.formEnabled && <form class="contact-form" name={contact.formName} method="POST" data-netlify="true" data-netlify-honeypot="bot-field">
+          <input type="hidden" name="form-name" value={contact.formName} />
+          <p class="visually-hidden"><label>Bot field<input name="bot-field" /></label></p>
+          <label>{contact.formLabels.name[locale]}<input name="name" autocomplete="name" required /></label>
+          <label>{contact.formLabels.email[locale]}<input type="email" name="email" autocomplete="email" required /></label>
+          <label>{contact.formLabels.message[locale]}<textarea name="message" rows="5" required></textarea></label>
+          <button type="submit">{contact.formLabels.submit[locale]}</button>
+        </form>}
+      </section>}
+    </div>
+  </div>
+</section>

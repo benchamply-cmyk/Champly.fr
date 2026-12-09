@@ -1,0 +1,107 @@
+{
+  "locale": "fr",
+  "editorialStatus": "proposed",
+  "meta": {
+    "title": "Benjamin Champly — Projets, business et digital",
+    "description": "Présentation professionnelle en gestion de projets, développement d'activité et transformation digitale, avec une ouverture internationale."
+  },
+  "ui": {
+    "skip": "Aller au contenu",
+    "menu": "Menu",
+    "home": "Accueil",
+    "presentation": "Présentation",
+    "nautic": "Développement nautique",
+    "contact": "Contact",
+    "theme": "Changer le thème de couleurs",
+    "light": "Clair",
+    "dark": "Sombre",
+    "language": "Langue",
+    "back": "Retour au portail",
+    "email": "Écrire un e-mail",
+    "footer": "Projets · Business · Digital"
+  },
+  "home": {
+    "eyebrow": "Un espace professionnel modulaire",
+    "title": "Benjamin Champly",
+    "intro": "Projets, business et digital. Un espace personnel ouvert à plusieurs secteurs et à l'international.",
+    "presentationDescription": "Gestion de projets, produit et développement d'activité.",
+    "nauticDescription": "Projets et opérations à l'international, avec une orientation yachting.",
+    "visualLabel": "Explorer les différentes directions",
+    "visualImage": ""
+  },
+  "presentation": {
+    "eyebrow": "Présentation professionnelle",
+    "title": "Relier les plans, les équipes et l'exécution.",
+    "intro": "Un parcours à l'interface du business et de l'IT, avec une expérience internationale notamment en Espagne. En gestion de projets, produit et développement d'activité, je clarifie les priorités, coordonne les équipes et fais avancer les décisions.",
+    "pillarsTitle": "Domaines d'intervention",
+    "pillars": [
+      {
+        "title": "Gestion de projets",
+        "body": "Cadrage, priorités, risques et coordination, de la planification à la livraison."
+      },
+      {
+        "title": "Gestion de produit et digital",
+        "body": "Traduire les besoins métier en priorités produit et rapprocher les équipes avec des méthodes agiles, notamment Scrum."
+      },
+      {
+        "title": "Développement d'activité",
+        "body": "Clarifier une offre, identifier des opportunités et organiser les étapes suivantes."
+      },
+      {
+        "title": "Communication",
+        "body": "Rendre les messages et les décisions clairs entre équipes et partenaires."
+      }
+    ],
+    "methodTitle": "Une méthode concrète",
+    "method": [
+      "Comprendre le contexte et l'objectif.",
+      "Définir les priorités et les responsabilités.",
+      "Coordonner l'avancement et lever les obstacles.",
+      "Faire le point, ajuster et transmettre les enseignements."
+    ],
+    "availabilityTitle": "Opportunités",
+    "availability": "Ouvert aux opportunités d'emploi et aux missions de conseil, y compris à l'international.",
+    "contactTitle": "Entrer en contact",
+    "contactText": "Présentez le contexte et l'enjeu. Nous pourrons ensuite discuter de la prochaine étape adaptée.",
+    "sections": [
+      {
+        "id": "pillars",
+        "visible": true,
+        "order": 0
+      },
+      {
+        "id": "method",
+        "visible": true,
+        "order": 1
+      },
+      {
+        "id": "opportunities",
+        "visible": true,
+        "order": 2
+      },
+      {
+        "id": "experience",
+        "visible": false,
+        "order": 3
+      },
+      {
+        "id": "education",
+        "visible": false,
+        "order": 4
+      },
+      {
+        "id": "languages",
+        "visible": false,
+        "order": 5
+      },
+      {
+        "id": "contact",
+        "visible": true,
+        "order": 6
+      }
+    ],
+    "experienceTitle": "Expériences",
+    "educationTitle": "Formation",
+    "languagesTitle": "Langues"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "visible": false,
+  "spaces": ["presentation"],
+  "title": { "en": "", "fr": "", "es": "" },
+  "intro": { "en": "", "fr": "", "es": "" },
+  "availability": "unconfirmed",
+  "availableFrom": "",
+  "collaborationTypes": [],
+  "roles": { "en": "", "fr": "", "es": "" },
+  "missions": { "en": "", "fr": "", "es": "" },
+  "sectors": { "en": "", "fr": "", "es": "" },
+  "regions": { "en": "", "fr": "", "es": "" },
+  "mobility": { "en": "", "fr": "", "es": "" },
+  "remoteWork": "unconfirmed",
+  "workingLanguages": [],
+  "cta": { "en": "", "fr": "", "es": "" },
+  "contactUrl": "#contact"
+}

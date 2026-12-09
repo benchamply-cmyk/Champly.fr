@@ -1,0 +1,226 @@
+{
+  "version": "1.0",
+  "space": "nautic-development",
+  "hero": {
+    "tagline": {
+      "en": "PROJECTS · BUSINESS · OPERATIONS",
+      "fr": "PROJETS · BUSINESS · OPÉRATIONS",
+      "es": "PROYECTOS · NEGOCIOS · OPERACIONES"
+    },
+    "headline": {
+      "en": [
+        "Driving projects.",
+        "Growing businesses.",
+        "Connecting people."
+      ],
+      "fr": [
+        "Piloter des projets.",
+        "Développer des activités.",
+        "Connecter les talents."
+      ],
+      "es": [
+        "Impulsar proyectos.",
+        "Desarrollar negocios.",
+        "Conectar personas."
+      ]
+    },
+    "subtitle": {
+      "en": "Connecting business, technology and operations in an international environment.",
+      "fr": "Connecter les enjeux commerciaux, technologiques et opérationnels dans un environnement international.",
+      "es": "Conectar negocio, tecnología y operaciones en un entorno internacional."
+    },
+    "description": {
+      "en": "Cross-industry expertise with a growing focus on yachting and maritime development.",
+      "fr": "Des compétences multisectorielles avec une orientation croissante vers le yachting et le développement maritime.",
+      "es": "Competencias multisectoriales con una orientación creciente hacia el sector náutico y el desarrollo marítimo."
+    },
+    "primaryCTA": {
+      "targetSection": "expertise",
+      "label": {
+        "en": "Explore my expertise",
+        "fr": "Découvrir mes compétences",
+        "es": "Descubrir mis competencias"
+      }
+    },
+    "secondaryCTA": {
+      "targetSection": "contact",
+      "label": {
+        "en": "Let's connect",
+        "fr": "Échangeons",
+        "es": "Hablemos"
+      }
+    },
+    "highlights": [
+      {
+        "id": "business-it",
+        "title": {
+          "en": "Business × IT",
+          "fr": "Business × IT",
+          "es": "Negocio × IT"
+        },
+        "description": {
+          "en": "Cross-functional expertise",
+          "fr": "Compétences transversales",
+          "es": "Competencias transversales"
+        }
+      },
+      {
+        "id": "international",
+        "title": {
+          "en": "International",
+          "fr": "International",
+          "es": "Internacional"
+        },
+        "description": {
+          "en": "Professional mindset",
+          "fr": "Ouverture professionnelle",
+          "es": "Perspectiva profesional"
+        }
+      },
+      {
+        "id": "languages",
+        "title": {
+          "en": "EN · FR · ES",
+          "fr": "EN · FR · ES",
+          "es": "EN · FR · ES"
+        },
+        "description": {
+          "en": "Multilingual",
+          "fr": "Multilingue",
+          "es": "Multilingüe"
+        }
+      }
+    ]
+  },
+  "professionalProfile": {
+    "sectionTitle": {
+      "en": "Professional Profile",
+      "fr": "Profil professionnel",
+      "es": "Perfil profesional"
+    },
+    "headline": {
+      "en": "A cross-functional profile. An international perspective.",
+      "fr": "Un profil transversal. Une perspective internationale.",
+      "es": "Un perfil transversal. Una perspectiva internacional."
+    },
+    "paragraphs": {
+      "en": [
+        "With a Master's degree in Management and a professional background in IT project management, product development and business development, I bring together complementary perspectives on business, technology and operations.",
+        "My experience working across technical and business environments has shaped a structured, collaborative and adaptable approach to solving problems, coordinating stakeholders and developing opportunities.",
+        "I am now looking to apply this cross-industry expertise to international businesses, with a particular interest in yachting and maritime operations."
+      ],
+      "fr": [
+        "Titulaire d'un Master en management, avec un parcours en gestion de projets IT, développement produit et développement commercial, je combine des perspectives complémentaires sur les enjeux commerciaux, technologiques et opérationnels.",
+        "Mon expérience dans des environnements techniques et commerciaux m'a permis de développer une approche structurée, collaborative et adaptable pour résoudre des problématiques, coordonner les parties prenantes et développer de nouvelles opportunités.",
+        "Je souhaite aujourd'hui mettre ces compétences multisectorielles au service d'entreprises internationales, avec un intérêt particulier pour le yachting et les opérations maritimes."
+      ],
+      "es": [
+        "Con un máster en Gestión Empresarial y una trayectoria profesional en gestión de proyectos tecnológicos, desarrollo de productos y desarrollo de negocio, combino perspectivas complementarias sobre negocio, tecnología y operaciones.",
+        "Mi experiencia en entornos técnicos y comerciales me ha permitido desarrollar un enfoque estructurado, colaborativo y adaptable para resolver problemas, coordinar a las partes interesadas y desarrollar nuevas oportunidades.",
+        "Actualmente busco aplicar estas competencias multisectoriales en empresas internacionales, con especial interés en el sector náutico y las operaciones marítimas."
+      ]
+    },
+    "highlights": [
+      {
+        "id": "education",
+        "icon": "graduation-cap",
+        "title": {
+          "en": "Master's degree",
+          "fr": "Master — Bac+5",
+          "es": "Máster"
+        },
+        "description": {
+          "en": "Management",
+          "fr": "Management",
+          "es": "Gestión Empresarial"
+        }
+      },
+      {
+        "id": "international-profile",
+        "icon": "globe",
+        "title": {
+          "en": "International profile",
+          "fr": "Profil international",
+          "es": "Perfil internacional"
+        },
+        "description": {
+          "en": "Multicultural environments",
+          "fr": "Environnements multiculturels",
+          "es": "Entornos multiculturales"
+        }
+      },
+      {
+        "id": "trilingual",
+        "icon": "languages",
+        "title": {
+          "en": "Trilingual",
+          "fr": "Trilingue",
+          "es": "Trilingüe"
+        },
+        "description": {
+          "en": "English · French · Spanish",
+          "fr": "Anglais · Français · Espagnol",
+          "es": "Inglés · Francés · Español"
+        }
+      },
+      {
+        "id": "cross-functional",
+        "icon": "workflow",
+        "title": {
+          "en": "Cross-functional",
+          "fr": "Profil transversal",
+          "es": "Perfil transversal"
+        },
+        "description": {
+          "en": "Business · Technology · Operations",
+          "fr": "Business · Technologie · Opérations",
+          "es": "Negocio · Tecnología · Operaciones"
+        }
+      }
+    ]
+  },
+  "expertiseHeader": {
+    "sectionTitle": {
+      "en": "Core Expertise",
+      "fr": "Domaines d'expertise",
+      "es": "Áreas de especialización"
+    },
+    "valueLabel": {
+      "en": "Business Value",
+      "fr": "Valeur ajoutée",
+      "es": "Valor aportado"
+    }
+  },
+  "industryHeader": {
+    "positioning": "potential-contributions",
+    "sectionTitle": {
+      "en": "Industry Applications",
+      "fr": "Applications sectorielles",
+      "es": "Aplicaciones sectoriales"
+    },
+    "headline": {
+      "en": "Cross-industry expertise. New maritime horizons.",
+      "fr": "Des compétences multisectorielles. De nouveaux horizons maritimes.",
+      "es": "Competencias multisectoriales. Nuevos horizontes marítimos."
+    },
+    "paragraphs": {
+      "en": [
+        "The yachting industry brings together international operations, customer experience, commercial development and increasingly complex digital ecosystems.",
+        "My ambition is to contribute to this environment by applying transferable expertise in project management, business development and digital transformation."
+      ],
+      "fr": [
+        "L'industrie du yachting associe opérations internationales, expérience client, développement commercial et écosystèmes digitaux de plus en plus complexes.",
+        "Mon ambition est de contribuer à cet environnement en mobilisant des compétences transférables en gestion de projets, développement commercial et transformation digitale."
+      ],
+      "es": [
+        "El sector náutico combina operaciones internacionales, experiencia del cliente, desarrollo comercial y ecosistemas digitales cada vez más complejos.",
+        "Mi objetivo es contribuir a este entorno aplicando competencias transferibles en gestión de proyectos, desarrollo de negocio y transformación digital."
+      ]
+    },
+    "contributionsLabel": {
+      "en": "Potential contributions",
+      "fr": "Contributions potentielles",
+      "es": "Contribuciones potenciales"
+    }
+  }
+}
