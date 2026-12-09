@@ -32,7 +32,7 @@
   "presentation": {
     "eyebrow": "Professional profile",
     "title": "Connecting plans, people and delivery.",
-    "intro": "Project management, product management and business development across sectors and borders. An approach built around clear priorities, coordination and practical progress.",
+    "intro": "A background connecting business and IT, with international experience including Spain. Across project, product and business development, the focus is on clear priorities, team coordination and practical progress.",
     "pillarsTitle": "Areas of work",
     "pillars": [
       {
@@ -73,11 +73,40 @@
       {"id": "contact", "visible": true, "order": 6}
     ],
     "experienceTitle": "Experience",
-    "experiences": [],
+    "experiences": [
+      {
+        "role": "Project Manager · Product Owner · Scrum Master",
+        "organization": "Organizations and dates to confirm",
+        "period": "To be specified",
+        "summary": "Roles named on the V0.1 site, connecting vision, product priorities and IT teams.",
+        "visible": false,
+        "order": 0
+      },
+      {
+        "role": "Complex projects in healthcare",
+        "organization": "Organizations and dates to confirm",
+        "period": "To be specified",
+        "summary": "The V0.1 site mentions demanding, high-risk projects where coordination and anticipation matter.",
+        "visible": false,
+        "order": 1
+      }
+    ],
     "educationTitle": "Education",
-    "education": [],
+    "education": [
+      {
+        "qualification": "Business master's degree, mentioned on the V0.1 site",
+        "institution": "Institution to confirm",
+        "period": "To be specified",
+        "visible": false,
+        "order": 0
+      }
+    ],
     "languagesTitle": "Languages",
-    "languages": []
+    "languages": [
+      { "language": "French", "level": "Level to confirm", "visible": false, "order": 0 },
+      { "language": "Spanish", "level": "Level to confirm", "visible": false, "order": 1 },
+      { "language": "English", "level": "Level to confirm", "visible": false, "order": 2 }
+    ]
   },
   "nautic": {
     "eyebrow": "Nautic Development",

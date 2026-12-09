@@ -32,7 +32,7 @@
   "presentation": {
     "eyebrow": "Présentation professionnelle",
     "title": "Relier les plans, les équipes et l'exécution.",
-    "intro": "Gestion de projets, gestion de produit et développement d'activité dans plusieurs secteurs et à l'international. Une méthode fondée sur des priorités claires, la coordination et des avancées concrètes.",
+    "intro": "Un parcours à l'interface du business et de l'IT, avec une expérience internationale notamment en Espagne. En gestion de projets, produit et développement d'activité, je clarifie les priorités, coordonne les équipes et fais avancer les décisions.",
     "pillarsTitle": "Domaines d'intervention",
     "pillars": [
       {
@@ -73,11 +73,40 @@
       {"id": "contact", "visible": true, "order": 6}
     ],
     "experienceTitle": "Expériences",
-    "experiences": [],
+    "experiences": [
+      {
+        "role": "Project Manager · Product Owner · Scrum Master",
+        "organization": "Organisations et dates à confirmer",
+        "period": "À préciser",
+        "summary": "Rôles cités dans la V0.1 pour relier vision, priorités produit et travail des équipes IT.",
+        "visible": false,
+        "order": 0
+      },
+      {
+        "role": "Projets complexes dans la santé",
+        "organization": "Organisations et dates à confirmer",
+        "period": "À préciser",
+        "summary": "La V0.1 évoque des projets exigeants et à risque où la coordination et l'anticipation comptent.",
+        "visible": false,
+        "order": 1
+      }
+    ],
     "educationTitle": "Formation",
-    "education": [],
+    "education": [
+      {
+        "qualification": "Master business (bac+5), mentionné dans la V0.1",
+        "institution": "Établissement à confirmer",
+        "period": "À préciser",
+        "visible": false,
+        "order": 0
+      }
+    ],
     "languagesTitle": "Langues",
-    "languages": []
+    "languages": [
+      { "language": "Français", "level": "Niveau à préciser", "visible": false, "order": 0 },
+      { "language": "Espagnol", "level": "Niveau à préciser", "visible": false, "order": 1 },
+      { "language": "Anglais", "level": "Niveau à préciser", "visible": false, "order": 2 }
+    ]
   },
   "nautic": {
     "eyebrow": "Développement nautique",

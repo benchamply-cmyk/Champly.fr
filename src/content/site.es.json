@@ -32,7 +32,7 @@
   "presentation": {
     "eyebrow": "Perfil profesional",
     "title": "Conectar planes, personas y ejecución.",
-    "intro": "Gestión de proyectos, gestión de producto y desarrollo de negocio en distintos sectores y a escala internacional. Un enfoque basado en prioridades claras, coordinación y avances concretos.",
+    "intro": "Una trayectoria en la intersección del negocio y la tecnología, con experiencia internacional, entre otros lugares en España. En proyectos, producto y desarrollo de negocio, el enfoque se basa en prioridades claras, coordinación y avances concretos.",
     "pillarsTitle": "Áreas de trabajo",
     "pillars": [
       {
@@ -73,11 +73,40 @@
       {"id": "contact", "visible": true, "order": 6}
     ],
     "experienceTitle": "Experiencia",
-    "experiences": [],
+    "experiences": [
+      {
+        "role": "Project Manager · Product Owner · Scrum Master",
+        "organization": "Organizaciones y fechas por confirmar",
+        "period": "Por precisar",
+        "summary": "Funciones citadas en la web V0.1 para conectar la visión, las prioridades de producto y los equipos de TI.",
+        "visible": false,
+        "order": 0
+      },
+      {
+        "role": "Proyectos complejos en salud",
+        "organization": "Organizaciones y fechas por confirmar",
+        "period": "Por precisar",
+        "summary": "La web V0.1 menciona proyectos exigentes y de riesgo en los que importan la coordinación y la anticipación.",
+        "visible": false,
+        "order": 1
+      }
+    ],
     "educationTitle": "Formación",
-    "education": [],
+    "education": [
+      {
+        "qualification": "Máster en negocios, mencionado en la web V0.1",
+        "institution": "Centro por confirmar",
+        "period": "Por precisar",
+        "visible": false,
+        "order": 0
+      }
+    ],
     "languagesTitle": "Idiomas",
-    "languages": []
+    "languages": [
+      { "language": "Francés", "level": "Nivel por precisar", "visible": false, "order": 0 },
+      { "language": "Español", "level": "Nivel por precisar", "visible": false, "order": 1 },
+      { "language": "Inglés", "level": "Nivel por precisar", "visible": false, "order": 2 }
+    ]
   },
   "nautic": {
     "eyebrow": "Desarrollo náutico",
