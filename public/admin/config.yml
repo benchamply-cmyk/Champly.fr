@@ -4,9 +4,9 @@ media_folder: public/media
 public_folder: /media
 publish_mode: editorial_workflow
 backend:
-  name: github
-  repo: benchamply-cmyk/Champly.fr
-  branch: main
+  name: turbo-github
+  turbo_site_id: b8e92140-123e-4dcf-87ec-97c786e965fb
+  branch: feat/decap-turbo-free
 collections:
   - name: translations
     label: Content by language
