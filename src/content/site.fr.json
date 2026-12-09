@@ -64,77 +64,44 @@
     "contactTitle": "Entrer en contact",
     "contactText": "Présentez le contexte et l'enjeu. Nous pourrons ensuite discuter de la prochaine étape adaptée.",
     "sections": [
-      {"id": "pillars", "visible": true, "order": 0},
-      {"id": "method", "visible": true, "order": 1},
-      {"id": "opportunities", "visible": true, "order": 2},
-      {"id": "experience", "visible": false, "order": 3},
-      {"id": "education", "visible": false, "order": 4},
-      {"id": "languages", "visible": false, "order": 5},
-      {"id": "contact", "visible": true, "order": 6}
+      {
+        "id": "pillars",
+        "visible": true,
+        "order": 0
+      },
+      {
+        "id": "method",
+        "visible": true,
+        "order": 1
+      },
+      {
+        "id": "opportunities",
+        "visible": true,
+        "order": 2
+      },
+      {
+        "id": "experience",
+        "visible": false,
+        "order": 3
+      },
+      {
+        "id": "education",
+        "visible": false,
+        "order": 4
+      },
+      {
+        "id": "languages",
+        "visible": false,
+        "order": 5
+      },
+      {
+        "id": "contact",
+        "visible": true,
+        "order": 6
+      }
     ],
     "experienceTitle": "Expériences",
-    "experiences": [
-      {
-        "role": "Project Manager · Product Owner · Scrum Master",
-        "organization": "Organisations et dates à confirmer",
-        "period": "À préciser",
-        "summary": "Rôles cités dans la V0.1 pour relier vision, priorités produit et travail des équipes IT.",
-        "visible": false,
-        "order": 0
-      },
-      {
-        "role": "Projets complexes dans la santé",
-        "organization": "Organisations et dates à confirmer",
-        "period": "À préciser",
-        "summary": "La V0.1 évoque des projets exigeants et à risque où la coordination et l'anticipation comptent.",
-        "visible": false,
-        "order": 1
-      }
-    ],
     "educationTitle": "Formation",
-    "education": [
-      {
-        "qualification": "Master business (bac+5), mentionné dans la V0.1",
-        "institution": "Établissement à confirmer",
-        "period": "À préciser",
-        "visible": false,
-        "order": 0
-      }
-    ],
-    "languagesTitle": "Langues",
-    "languages": [
-      { "language": "Français", "level": "Niveau à préciser", "visible": false, "order": 0 },
-      { "language": "Espagnol", "level": "Niveau à préciser", "visible": false, "order": 1 },
-      { "language": "Anglais", "level": "Niveau à préciser", "visible": false, "order": 2 }
-    ]
-  },
-  "nautic": {
-    "eyebrow": "Développement nautique",
-    "title": "Projets et opérations à l'international.",
-    "intro": "Une orientation professionnelle associant gestion de projets, développement d'activité et coordination opérationnelle, avec le yachting comme secteur privilégié, sans exclusivité.",
-    "focusTitle": "Axes de travail",
-    "focus": [
-      {
-        "title": "Projets",
-        "body": "Structurer les objectifs, les chantiers et les décisions entre plusieurs lieux et équipes."
-      },
-      {
-        "title": "Développement",
-        "body": "Explorer des opportunités et accompagner la création de partenariats."
-      },
-      {
-        "title": "Opérations",
-        "body": "Coordonner les personnes, les informations et les calendriers à l'international."
-      },
-      {
-        "title": "Digital",
-        "body": "Relier les besoins opérationnels à des outils et processus numériques utiles."
-      }
-    ],
-    "note": "L'orientation yachting décrit un axe de développement. Aucune qualification maritime, référence client ou traversée future n'est présentée ici comme acquise.",
-    "contactTitle": "Discuter d'une opportunité",
-    "contactText": "Ouvert aux échanges pour un emploi ou une mission de conseil dans le yachting et dans d'autres secteurs.",
-    "featureImage": "",
-    "featureImageAlt": ""
+    "languagesTitle": "Langues"
   }
 }

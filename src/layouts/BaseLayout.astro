@@ -3,10 +3,11 @@ import "../styles/global.css";
 import themeData from "../config/theme.json";
 import { themeSchema } from "../content/schema.mjs";
 
-const { locale, content, visibleSpaceIds } = Astro.props;
+const { locale, content, visibleSpaceIds, canonicalPath, alternatePaths } = Astro.props;
 const theme = themeSchema.parse(themeData);
 const path = locale === "en" ? "/" : "/" + locale + "/";
-const canonical = new URL(path, Astro.site).toString();
+const canonical = new URL(canonicalPath || path, Astro.site).toString();
+const alternate = alternatePaths || { en: "/", fr: "/fr/", es: "/es/" };
 const robots = process.env.CONTEXT === "production" ? "index,follow" : "noindex,nofollow";
 const themeCSS = [
   ":root {",
@@ -14,7 +15,23 @@ const themeCSS = [
   "--ink: " + theme.light.text + ";",
   "--muted: " + theme.light.muted + ";",
   "--surface: " + theme.light.surface + ";",
-  "--font: " + theme.fontFamily + ";",
+  "--primary: " + theme.light.primary + ";",
+  "--secondary: " + theme.light.secondary + ";",
+  "--accent: " + theme.light.accent + ";",
+  "--border-color: " + theme.light.border + ";",
+  "--button-bg: " + theme.light.button + ";",
+  "--button-ink: " + theme.light.buttonText + ";",
+  "--font: " + theme.bodyFont + ";",
+  "--heading-font: " + theme.headingFont + ";",
+  "--base-font: " + theme.baseFontPx + "px;",
+  "--leading: " + theme.lineHeight + ";",
+  "--heading-weight: " + theme.headingWeight + ";",
+  "--body-weight: " + theme.bodyWeight + ";",
+  "--tracking: " + theme.letterSpacingEm + "em;",
+  "--type-scale: " + theme.typeScale + ";",
+  "--type-factor: " + (theme.typeScale / 1.2) + ";",
+  "--animation-speed: " + (theme.animationIntensity === "subtle" ? ".25s" : ".4s") + ";",
+  "--content-width: " + theme.maxWidthPx + "px;",
   "--radius: " + theme.radiusPx + "px;",
   "--space: " + theme.spacingPx + "px;",
   "}",
@@ -23,12 +40,18 @@ const themeCSS = [
   "--ink: " + theme.dark.text + ";",
   "--muted: " + theme.dark.muted + ";",
   "--surface: " + theme.dark.surface + ";",
+  "--primary: " + theme.dark.primary + ";",
+  "--secondary: " + theme.dark.secondary + ";",
+  "--accent: " + theme.dark.accent + ";",
+  "--border-color: " + theme.dark.border + ";",
+  "--button-bg: " + theme.dark.button + ";",
+  "--button-ink: " + theme.dark.buttonText + ";",
   "}",
 ].join("");
 ---
 
 <!doctype html>
-<html lang={locale} data-visible-spaces={visibleSpaceIds.join(" ")}>
+<html lang={locale} data-visible-spaces={visibleSpaceIds.join(" ")} data-theme-default={theme.defaultTheme} data-follow-system={String(theme.followSystem)} data-animations={String(theme.animationsEnabled)} data-density={theme.density} data-card-style={theme.cardStyle} data-button-style={theme.buttonStyle} data-border-style={theme.borderStyle} data-shadow-style={theme.shadowStyle}>
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
@@ -37,11 +60,9 @@ const themeCSS = [
     <meta name="description" content={content.meta.description} />
     <title>{content.meta.title}</title>
     <link rel="canonical" href={canonical} />
-    <link rel="alternate" hreflang="en" href={new URL("/", Astro.site).toString()} />
-    <link rel="alternate" hreflang="fr" href={new URL("/fr/", Astro.site).toString()} />
-    <link rel="alternate" hreflang="es" href={new URL("/es/", Astro.site).toString()} />
-    <link rel="alternate" hreflang="x-default" href={new URL("/", Astro.site).toString()} />
-    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    {Object.entries(alternate).map(([code, value]) => <link rel="alternate" hreflang={code} href={new URL(value, Astro.site).toString()} />)}
+    <link rel="alternate" hreflang="x-default" href={new URL(alternate.en || canonicalPath || path, Astro.site).toString()} />
+    <link rel="icon" href={theme.favicon} type="image/svg+xml" />
     <style is:inline set:html={themeCSS}></style>
     <script is:inline>
       (() => {
@@ -57,7 +78,7 @@ const themeCSS = [
           const stored = localStorage.getItem("champly-theme");
           root.dataset.theme = stored === "light" || stored === "dark"
             ? stored
-            : matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+            : root.dataset.followSystem === "true" && matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : root.dataset.themeDefault === "dark" ? "dark" : "light";
         } catch {
           root.dataset.theme = "light";
         }

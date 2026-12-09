@@ -3,85 +3,163 @@ display_url: https://champly.fr
 media_folder: public/media
 public_folder: /media
 publish_mode: editorial_workflow
-
 backend:
   name: github
   repo: benchamply-cmyk/Champly.fr
   branch: main
-
 collections:
   - name: translations
     label: Content by language
     folder: src/content
     create: false
     delete: false
-    publish: false
     identifier_field: locale
     extension: json
     format: json
     editor:
       preview: true
     fields:
-      - { label: Locale, name: locale, widget: hidden }
-      - { label: Editorial status, name: editorialStatus, widget: select, options: [proposed, validated] }
+      - label: Locale
+        name: locale
+        widget: hidden
+      - label: Editorial status
+        name: editorialStatus
+        widget: select
+        options:
+          - proposed
+          - validated
       - label: Search metadata
         name: meta
         widget: object
         fields:
-          - { label: Page title, name: title, widget: string }
-          - { label: Description, name: description, widget: text }
+          - label: Page title
+            name: title
+            widget: string
+          - label: Description
+            name: description
+            widget: text
       - label: Navigation and controls
         name: ui
         widget: object
         fields:
-          - { label: Skip link, name: skip, widget: string }
-          - { label: Menu, name: menu, widget: string }
-          - { label: Home, name: home, widget: string }
-          - { label: Profile, name: presentation, widget: string }
-          - { label: Nautic Development, name: nautic, widget: string }
-          - { label: Contact, name: contact, widget: string }
-          - { label: Theme switch, name: theme, widget: string }
-          - { label: Light theme, name: light, widget: string }
-          - { label: Dark theme, name: dark, widget: string }
-          - { label: Language, name: language, widget: string }
-          - { label: Back link, name: back, widget: string }
-          - { label: Email button, name: email, widget: string }
-          - { label: Footer, name: footer, widget: string }
+          - label: Skip link
+            name: skip
+            widget: string
+          - label: Menu
+            name: menu
+            widget: string
+          - label: Home
+            name: home
+            widget: string
+          - label: Profile
+            name: presentation
+            widget: string
+          - label: Nautic Development
+            name: nautic
+            widget: string
+          - label: Contact
+            name: contact
+            widget: string
+          - label: Theme switch
+            name: theme
+            widget: string
+          - label: Light theme
+            name: light
+            widget: string
+          - label: Dark theme
+            name: dark
+            widget: string
+          - label: Language
+            name: language
+            widget: string
+          - label: Back link
+            name: back
+            widget: string
+          - label: Email button
+            name: email
+            widget: string
+          - label: Footer
+            name: footer
+            widget: string
       - label: Portal
         name: home
         widget: object
         fields:
-          - { label: Eyebrow, name: eyebrow, widget: string }
-          - { label: Title, name: title, widget: string }
-          - { label: Intro, name: intro, widget: text }
-          - { label: Profile description, name: presentationDescription, widget: text }
-          - { label: Nautic description, name: nauticDescription, widget: text }
-          - { label: Visual description for assistive technology, name: visualLabel, widget: string }
-          - { label: Portal image, name: visualImage, widget: image, required: false }
+          - label: Eyebrow
+            name: eyebrow
+            widget: string
+          - label: Title
+            name: title
+            widget: string
+          - label: Intro
+            name: intro
+            widget: text
+          - label: Profile description
+            name: presentationDescription
+            widget: text
+          - label: Nautic description
+            name: nauticDescription
+            widget: text
+          - label: Visual description for assistive technology
+            name: visualLabel
+            widget: string
+          - label: Portal image
+            name: visualImage
+            widget: image
+            required: false
+            choose_url: false
+            media_library:
+              config:
+                max_file_size: 5000000
       - label: Profile
         name: presentation
         widget: object
         fields:
-          - { label: Eyebrow, name: eyebrow, widget: string }
-          - { label: Title, name: title, widget: string }
-          - { label: Intro, name: intro, widget: text }
-          - { label: Pillars heading, name: pillarsTitle, widget: string }
+          - label: Eyebrow
+            name: eyebrow
+            widget: string
+          - label: Title
+            name: title
+            widget: string
+          - label: Intro
+            name: intro
+            widget: text
+          - label: Pillars heading
+            name: pillarsTitle
+            widget: string
           - label: Pillars
             name: pillars
             widget: list
             summary: "{{fields.title}}"
             fields:
-              - { label: Title, name: title, widget: string }
-              - { label: Text, name: body, widget: text }
-          - { label: Method heading, name: methodTitle, widget: string }
+              - label: Title
+                name: title
+                widget: string
+              - label: Text
+                name: body
+                widget: text
+          - label: Method heading
+            name: methodTitle
+            widget: string
           - label: Method steps
             name: method
             widget: list
-            field: { label: Step, name: step, widget: string }
-          - { label: Opportunities heading, name: availabilityTitle, widget: string }
-          - { label: Opportunities text, name: availability, widget: text }
-          - { label: Contact heading, name: contactTitle, widget: string }
-          - { label: Contact text, name: contactText, widget: text }
+            field:
+              label: Step
+              name: step
+              widget: string
+          - label: Opportunities heading
+            name: availabilityTitle
+            widget: string
+          - label: Opportunities text
+            name: availability
+            widget: text
+          - label: Contact heading
+            name: contactTitle
+            widget: string
+          - label: Contact text
+            name: contactText
+            widget: text
           - label: Section order and visibility
             name: sections
             widget: list
@@ -89,67 +167,2011 @@ collections:
             allow_remove: false
             summary: "{{fields.id}}"
             fields:
-              - { label: Section ID, name: id, widget: select, options: [pillars, method, opportunities, experience, education, languages, contact] }
-              - { label: Visible, name: visible, widget: boolean }
-              - { label: Order, name: order, widget: number, value_type: int, min: 0 }
-          - { label: Experience heading, name: experienceTitle, widget: string }
-          - label: Professional experience
-            name: experiences
-            widget: list
-            summary: "{{fields.role}}"
+              - label: Section ID
+                name: id
+                widget: select
+                options:
+                  - pillars
+                  - method
+                  - opportunities
+                  - experience
+                  - education
+                  - languages
+                  - contact
+              - label: Visible
+                name: visible
+                widget: boolean
+              - label: Order
+                name: order
+                widget: number
+                value_type: int
+                min: 0
+          - label: Experience heading
+            name: experienceTitle
+            widget: string
+          - label: Education heading
+            name: educationTitle
+            widget: string
+          - label: Languages heading
+            name: languagesTitle
+            widget: string
+  - name: nautic-editorial
+    label: Nautic Development content
+    delete: false
+    editor:
+      preview: true
+    files:
+      - name: nautic-editorial
+        label: Nautic Development
+        file: src/content/admin/nautic-editorial.json
+        fields:
+          - label: Editorial version
+            name: version
+            widget: hidden
+          - label: Space
+            name: space
+            widget: hidden
+          - label: Hero
+            name: hero
+            widget: object
             fields:
-              - { label: Role, name: role, widget: string }
-              - { label: Organisation, name: organization, widget: string }
-              - { label: Period, name: period, widget: string }
-              - { label: Description, name: summary, widget: text }
-              - { label: Visible, name: visible, widget: boolean, default: false }
-              - { label: Order, name: order, widget: number, value_type: int, min: 0 }
-          - { label: Education heading, name: educationTitle, widget: string }
+              - label: Tagline
+                name: tagline
+                widget: object
+                required: false
+                fields:
+                  - label: EN
+                    name: en
+                    widget: string
+                    required: false
+                  - label: FR
+                    name: fr
+                    widget: string
+                    required: false
+                  - label: ES
+                    name: es
+                    widget: string
+                    required: false
+              - label: Three headline lines
+                name: headline
+                widget: object
+                fields:
+                  - label: EN
+                    name: en
+                    widget: list
+                    required: false
+                    field:
+                      label: Text
+                      name: text
+                      widget: string
+                  - label: FR
+                    name: fr
+                    widget: list
+                    required: false
+                    field:
+                      label: Text
+                      name: text
+                      widget: string
+                  - label: ES
+                    name: es
+                    widget: list
+                    required: false
+                    field:
+                      label: Text
+                      name: text
+                      widget: string
+              - label: Subtitle
+                name: subtitle
+                widget: object
+                required: false
+                fields:
+                  - label: EN
+                    name: en
+                    widget: text
+                    required: false
+                  - label: FR
+                    name: fr
+                    widget: text
+                    required: false
+                  - label: ES
+                    name: es
+                    widget: text
+                    required: false
+              - label: Description
+                name: description
+                widget: object
+                required: false
+                fields:
+                  - label: EN
+                    name: en
+                    widget: text
+                    required: false
+                  - label: FR
+                    name: fr
+                    widget: text
+                    required: false
+                  - label: ES
+                    name: es
+                    widget: text
+                    required: false
+              - label: Primary action
+                name: primaryCTA
+                widget: object
+                fields:
+                  - label: Target section
+                    name: targetSection
+                    widget: select
+                    options:
+                      - expertise
+                      - contact
+                  - label: Button label
+                    name: label
+                    widget: object
+                    required: false
+                    fields:
+                      - label: EN
+                        name: en
+                        widget: string
+                        required: false
+                      - label: FR
+                        name: fr
+                        widget: string
+                        required: false
+                      - label: ES
+                        name: es
+                        widget: string
+                        required: false
+              - label: Secondary action
+                name: secondaryCTA
+                widget: object
+                fields:
+                  - label: Target section
+                    name: targetSection
+                    widget: select
+                    options:
+                      - expertise
+                      - contact
+                  - label: Button label
+                    name: label
+                    widget: object
+                    required: false
+                    fields:
+                      - label: EN
+                        name: en
+                        widget: string
+                        required: false
+                      - label: FR
+                        name: fr
+                        widget: string
+                        required: false
+                      - label: ES
+                        name: es
+                        widget: string
+                        required: false
+              - label: Credibility highlights
+                name: highlights
+                widget: list
+                required: false
+                fields:
+                  - &a1
+                    label: Stable ID
+                    name: id
+                    widget: string
+                  - &a2
+                    label: Title
+                    name: title
+                    widget: object
+                    required: false
+                    fields:
+                      - label: EN
+                        name: en
+                        widget: string
+                        required: false
+                      - label: FR
+                        name: fr
+                        widget: string
+                        required: false
+                      - label: ES
+                        name: es
+                        widget: string
+                        required: false
+                  - &a3
+                    label: Description
+                    name: description
+                    widget: object
+                    required: false
+                    fields:
+                      - label: EN
+                        name: en
+                        widget: text
+                        required: false
+                      - label: FR
+                        name: fr
+                        widget: text
+                        required: false
+                      - label: ES
+                        name: es
+                        widget: text
+                        required: false
+                summary: "{{fields.id}}"
+          - label: Professional profile
+            name: professionalProfile
+            widget: object
+            fields:
+              - label: Section title
+                name: sectionTitle
+                widget: object
+                required: false
+                fields:
+                  - label: EN
+                    name: en
+                    widget: string
+                    required: false
+                  - label: FR
+                    name: fr
+                    widget: string
+                    required: false
+                  - label: ES
+                    name: es
+                    widget: string
+                    required: false
+              - label: Headline
+                name: headline
+                widget: object
+                required: false
+                fields:
+                  - label: EN
+                    name: en
+                    widget: text
+                    required: false
+                  - label: FR
+                    name: fr
+                    widget: text
+                    required: false
+                  - label: ES
+                    name: es
+                    widget: text
+                    required: false
+              - label: Paragraphs
+                name: paragraphs
+                widget: object
+                fields:
+                  - label: EN
+                    name: en
+                    widget: list
+                    required: false
+                    field:
+                      label: Text
+                      name: text
+                      widget: string
+                  - label: FR
+                    name: fr
+                    widget: list
+                    required: false
+                    field:
+                      label: Text
+                      name: text
+                      widget: string
+                  - label: ES
+                    name: es
+                    widget: list
+                    required: false
+                    field:
+                      label: Text
+                      name: text
+                      widget: string
+              - label: Credibility highlights
+                name: highlights
+                widget: list
+                required: false
+                fields:
+                  - *a1
+                  - *a2
+                  - *a3
+                  - label: Icon
+                    name: icon
+                    widget: string
+                summary: "{{fields.id}}"
+          - label: Core expertise heading
+            name: expertiseHeader
+            widget: object
+            fields:
+              - label: Section title
+                name: sectionTitle
+                widget: object
+                required: false
+                fields:
+                  - label: EN
+                    name: en
+                    widget: string
+                    required: false
+                  - label: FR
+                    name: fr
+                    widget: string
+                    required: false
+                  - label: ES
+                    name: es
+                    widget: string
+                    required: false
+              - label: Value label
+                name: valueLabel
+                widget: object
+                required: false
+                fields:
+                  - label: EN
+                    name: en
+                    widget: string
+                    required: false
+                  - label: FR
+                    name: fr
+                    widget: string
+                    required: false
+                  - label: ES
+                    name: es
+                    widget: string
+                    required: false
+          - label: Industry applications heading
+            name: industryHeader
+            widget: object
+            fields:
+              - label: Positioning
+                name: positioning
+                widget: hidden
+              - label: Section title
+                name: sectionTitle
+                widget: object
+                required: false
+                fields:
+                  - label: EN
+                    name: en
+                    widget: string
+                    required: false
+                  - label: FR
+                    name: fr
+                    widget: string
+                    required: false
+                  - label: ES
+                    name: es
+                    widget: string
+                    required: false
+              - label: Headline
+                name: headline
+                widget: object
+                required: false
+                fields:
+                  - label: EN
+                    name: en
+                    widget: text
+                    required: false
+                  - label: FR
+                    name: fr
+                    widget: text
+                    required: false
+                  - label: ES
+                    name: es
+                    widget: text
+                    required: false
+              - label: Intro paragraphs
+                name: paragraphs
+                widget: object
+                fields:
+                  - label: EN
+                    name: en
+                    widget: list
+                    required: false
+                    field:
+                      label: Text
+                      name: text
+                      widget: string
+                  - label: FR
+                    name: fr
+                    widget: list
+                    required: false
+                    field:
+                      label: Text
+                      name: text
+                      widget: string
+                  - label: ES
+                    name: es
+                    widget: list
+                    required: false
+                    field:
+                      label: Text
+                      name: text
+                      widget: string
+              - label: Potential contributions label
+                name: contributionsLabel
+                widget: object
+                required: false
+                fields:
+                  - label: EN
+                    name: en
+                    widget: string
+                    required: false
+                  - label: FR
+                    name: fr
+                    widget: string
+                    required: false
+                  - label: ES
+                    name: es
+                    widget: string
+                    required: false
+    preview_path: /#nautic-development
+  - name: profile
+    label: Profile
+    delete: false
+    editor:
+      preview: true
+    files:
+      - label: Profile
+        name: profile
+        file: src/content/admin/profile.json
+        fields:
+          - label: First name
+            name: firstName
+            widget: string
+          - label: Last name
+            name: lastName
+            widget: string
+          - label: Display name
+            name: displayName
+            widget: string
+          - label: Professional title
+            name: title
+            widget: object
+            required: false
+            fields:
+              - label: EN
+                name: en
+                widget: text
+                required: false
+              - label: FR
+                name: fr
+                widget: text
+                required: false
+              - label: ES
+                name: es
+                widget: text
+                required: false
+          - label: Subtitle
+            name: subtitle
+            widget: object
+            required: false
+            fields:
+              - label: EN
+                name: en
+                widget: text
+                required: false
+              - label: FR
+                name: fr
+                widget: text
+                required: false
+              - label: ES
+                name: es
+                widget: text
+                required: false
+          - label: Signature
+            name: signature
+            widget: object
+            required: false
+            fields:
+              - label: EN
+                name: en
+                widget: text
+                required: false
+              - label: FR
+                name: fr
+                widget: text
+                required: false
+              - label: ES
+                name: es
+                widget: text
+                required: false
+          - label: Profile photo
+            name: photo
+            widget: image
+            required: false
+            choose_url: false
+            media_library:
+              config:
+                max_file_size: 5000000
+          - label: Photo alternative text
+            name: photoAlt
+            widget: object
+            required: false
+            fields:
+              - label: EN
+                name: en
+                widget: string
+                required: false
+              - label: FR
+                name: fr
+                widget: string
+                required: false
+              - label: ES
+                name: es
+                widget: string
+                required: false
+          - label: Show photo
+            name: showPhoto
+            widget: boolean
+            required: false
+            default: false
+          - label: Short biography
+            name: shortBio
+            widget: object
+            required: false
+            fields:
+              - label: EN
+                name: en
+                widget: text
+                required: false
+              - label: FR
+                name: fr
+                widget: text
+                required: false
+              - label: ES
+                name: es
+                widget: text
+                required: false
+          - label: Detailed biography
+            name: fullBio
+            widget: object
+            required: false
+            fields:
+              - label: EN
+                name: en
+                widget: markdown
+                required: false
+              - label: FR
+                name: fr
+                widget: markdown
+                required: false
+              - label: ES
+                name: es
+                widget: markdown
+                required: false
+          - label: Professional location
+            name: location
+            widget: object
+            required: false
+            fields:
+              - label: EN
+                name: en
+                widget: text
+                required: false
+              - label: FR
+                name: fr
+                widget: text
+                required: false
+              - label: ES
+                name: es
+                widget: text
+                required: false
+          - label: Show location
+            name: showLocation
+            widget: boolean
+            required: false
+            default: false
+          - label: Geographic mobility
+            name: mobility
+            widget: object
+            required: false
+            fields:
+              - label: EN
+                name: en
+                widget: text
+                required: false
+              - label: FR
+                name: fr
+                widget: text
+                required: false
+              - label: ES
+                name: es
+                widget: text
+                required: false
+          - label: Spoken languages
+            name: spokenLanguages
+            widget: list
+            required: false
+            fields:
+              - label: Language code
+                name: code
+                widget: string
+              - label: Proficiency level
+                name: level
+                widget: object
+                required: false
+                fields:
+                  - label: EN
+                    name: en
+                    widget: text
+                    required: false
+                  - label: FR
+                    name: fr
+                    widget: text
+                    required: false
+                  - label: ES
+                    name: es
+                    widget: text
+                    required: false
+              - label: Visible
+                name: visible
+                widget: boolean
+                required: false
+                default: false
+            summary: "{{fields.code}}"
+          - label: Show languages
+            name: showLanguages
+            widget: boolean
+            required: false
+            default: false
           - label: Education
             name: education
             widget: list
-            summary: "{{fields.qualification}}"
+            required: false
             fields:
-              - { label: Qualification, name: qualification, widget: string }
-              - { label: Institution, name: institution, widget: string }
-              - { label: Period, name: period, widget: string }
-              - { label: Visible, name: visible, widget: boolean, default: false }
-              - { label: Order, name: order, widget: number, value_type: int, min: 0 }
-          - { label: Languages heading, name: languagesTitle, widget: string }
-          - label: Languages
-            name: languages
+              - label: Stable ID
+                name: id
+                widget: string
+              - label: Qualification
+                name: qualification
+                widget: object
+                required: false
+                fields:
+                  - label: EN
+                    name: en
+                    widget: text
+                    required: false
+                  - label: FR
+                    name: fr
+                    widget: text
+                    required: false
+                  - label: ES
+                    name: es
+                    widget: text
+                    required: false
+              - label: Institution
+                name: institution
+                widget: object
+                required: false
+                fields:
+                  - label: EN
+                    name: en
+                    widget: text
+                    required: false
+                  - label: FR
+                    name: fr
+                    widget: text
+                    required: false
+                  - label: ES
+                    name: es
+                    widget: text
+                    required: false
+              - label: Period
+                name: period
+                widget: string
+                required: false
+              - label: Visible
+                name: visible
+                widget: boolean
+                required: false
+                default: false
+            summary: "{{fields.title.en}}"
+          - label: Show education
+            name: showEducation
+            widget: boolean
+            required: false
+            default: false
+          - label: Downloadable CV
+            name: cv
+            widget: file
+            required: false
+            choose_url: false
+            media_library:
+              config:
+                max_file_size: 3000000
+          - label: Show CV
+            name: showCv
+            widget: boolean
+            required: false
+            default: false
+          - label: Space variants
+            name: spaceVariants
             widget: list
-            summary: "{{fields.language}}"
+            required: false
             fields:
-              - { label: Language, name: language, widget: string }
-              - { label: Level, name: level, widget: string }
-              - { label: Visible, name: visible, widget: boolean, default: false }
-              - { label: Order, name: order, widget: number, value_type: int, min: 0 }
-      - label: Nautic Development
-        name: nautic
-        widget: object
-        fields:
-          - { label: Eyebrow, name: eyebrow, widget: string }
-          - { label: Title, name: title, widget: string }
-          - { label: Intro, name: intro, widget: text }
-          - { label: Focus heading, name: focusTitle, widget: string }
-          - label: Focus cards
-            name: focus
-            widget: list
-            summary: "{{fields.title}}"
-            fields:
-              - { label: Title, name: title, widget: string }
-              - { label: Text, name: body, widget: text }
-          - { label: Editorial note, name: note, widget: text }
-          - { label: Contact heading, name: contactTitle, widget: string }
-          - { label: Contact text, name: contactText, widget: text }
-          - { label: Feature image, name: featureImage, widget: image, required: false }
-          - { label: Feature image alternative text, name: featureImageAlt, widget: string, required: false }
-
-  - name: settings
-    label: Site settings
+              - label: Space
+                name: space
+                widget: select
+                options:
+                  - presentation
+                  - nautic-development
+              - label: Title
+                name: title
+                widget: object
+                required: false
+                fields:
+                  - label: EN
+                    name: en
+                    widget: text
+                    required: false
+                  - label: FR
+                    name: fr
+                    widget: text
+                    required: false
+                  - label: ES
+                    name: es
+                    widget: text
+                    required: false
+              - label: Short biography
+                name: shortBio
+                widget: object
+                required: false
+                fields:
+                  - label: EN
+                    name: en
+                    widget: text
+                    required: false
+                  - label: FR
+                    name: fr
+                    widget: text
+                    required: false
+                  - label: ES
+                    name: es
+                    widget: text
+                    required: false
+            summary: "{{fields.title.en}}"
+  - name: expertise
+    label: Expertise
     delete: false
-    publish: false
+    editor:
+      preview: true
+    files:
+      - label: Expertise
+        name: expertise
+        file: src/content/admin/expertise.json
+        fields:
+          - label: Expertise items
+            name: items
+            widget: list
+            required: false
+            fields:
+              - &a4
+                label: Stable ID
+                name: id
+                widget: string
+              - &a5
+                label: Publication status
+                name: status
+                widget: select
+                options:
+                  - draft
+                  - published
+                default: draft
+              - &a6
+                label: Visible
+                name: visible
+                widget: boolean
+                required: false
+                default: false
+              - &a7
+                label: Order
+                name: order
+                widget: number
+                value_type: int
+                min: 0
+                required: false
+                default: 0
+              - &a8
+                label: Spaces
+                name: spaces
+                widget: select
+                multiple: true
+                required: false
+                options:
+                  - presentation
+                  - nautic-development
+              - label: Title
+                name: title
+                widget: object
+                required: false
+                fields:
+                  - label: EN
+                    name: en
+                    widget: text
+                    required: false
+                  - label: FR
+                    name: fr
+                    widget: text
+                    required: false
+                  - label: ES
+                    name: es
+                    widget: text
+                    required: false
+              - label: Category
+                name: category
+                widget: string
+              - label: Short description
+                name: shortDescription
+                widget: object
+                required: false
+                fields:
+                  - label: EN
+                    name: en
+                    widget: text
+                    required: false
+                  - label: FR
+                    name: fr
+                    widget: text
+                    required: false
+                  - label: ES
+                    name: es
+                    widget: text
+                    required: false
+              - label: Detailed description
+                name: description
+                widget: object
+                required: false
+                fields:
+                  - label: EN
+                    name: en
+                    widget: markdown
+                    required: false
+                  - label: FR
+                    name: fr
+                    widget: markdown
+                    required: false
+                  - label: ES
+                    name: es
+                    widget: markdown
+                    required: false
+              - label: Skills by language
+                name: skills
+                widget: object
+                fields:
+                  - label: EN
+                    name: en
+                    widget: list
+                    required: false
+                    field:
+                      label: Text
+                      name: text
+                      widget: string
+                  - label: FR
+                    name: fr
+                    widget: list
+                    required: false
+                    field:
+                      label: Text
+                      name: text
+                      widget: string
+                  - label: ES
+                    name: es
+                    widget: list
+                    required: false
+                    field:
+                      label: Text
+                      name: text
+                      widget: string
+              - label: Methods and tools
+                name: methods
+                widget: list
+                required: false
+                field:
+                  label: Value
+                  name: value
+                  widget: string
+              - label: Business benefits
+                name: benefits
+                widget: object
+                required: false
+                fields:
+                  - label: EN
+                    name: en
+                    widget: text
+                    required: false
+                  - label: FR
+                    name: fr
+                    widget: text
+                    required: false
+                  - label: ES
+                    name: es
+                    widget: text
+                    required: false
+              - label: Icon
+                name: icon
+                widget: string
+                required: false
+              - label: Illustration
+                name: image
+                widget: image
+                required: false
+                choose_url: false
+                media_library:
+                  config:
+                    max_file_size: 5000000
+              - label: Image alternative text
+                name: imageAlt
+                widget: object
+                required: false
+                fields:
+                  - label: EN
+                    name: en
+                    widget: string
+                    required: false
+                  - label: FR
+                    name: fr
+                    widget: string
+                    required: false
+                  - label: ES
+                    name: es
+                    widget: string
+                    required: false
+              - label: Featured
+                name: featured
+                widget: boolean
+                required: false
+                default: false
+            summary: "{{fields.id}}"
+    preview_path: /#nautic-development
+  - name: industry-applications
+    label: Industry Applications
+    delete: false
+    editor:
+      preview: true
+    files:
+      - label: Industry Applications
+        name: industry-applications
+        file: src/content/admin/industry-applications.json
+        fields:
+          - label: Sector applications
+            name: items
+            widget: list
+            required: false
+            fields:
+              - *a4
+              - *a5
+              - *a6
+              - *a7
+              - *a8
+              - label: Sector
+                name: sector
+                widget: object
+                required: false
+                fields:
+                  - label: EN
+                    name: en
+                    widget: text
+                    required: false
+                  - label: FR
+                    name: fr
+                    widget: text
+                    required: false
+                  - label: ES
+                    name: es
+                    widget: text
+                    required: false
+              - label: Title
+                name: title
+                widget: object
+                required: false
+                fields:
+                  - label: EN
+                    name: en
+                    widget: text
+                    required: false
+                  - label: FR
+                    name: fr
+                    widget: text
+                    required: false
+                  - label: ES
+                    name: es
+                    widget: text
+                    required: false
+              - label: Description
+                name: description
+                widget: object
+                required: false
+                fields:
+                  - label: EN
+                    name: en
+                    widget: text
+                    required: false
+                  - label: FR
+                    name: fr
+                    widget: text
+                    required: false
+                  - label: ES
+                    name: es
+                    widget: text
+                    required: false
+              - label: Business challenges
+                name: challenges
+                widget: object
+                required: false
+                fields:
+                  - label: EN
+                    name: en
+                    widget: text
+                    required: false
+                  - label: FR
+                    name: fr
+                    widget: text
+                    required: false
+                  - label: ES
+                    name: es
+                    widget: text
+                    required: false
+              - label: Applicable expertise IDs
+                name: expertiseIds
+                widget: list
+                required: false
+                field:
+                  label: Value
+                  name: value
+                  widget: string
+              - label: Concrete applications
+                name: applications
+                widget: object
+                required: false
+                fields:
+                  - label: EN
+                    name: en
+                    widget: text
+                    required: false
+                  - label: FR
+                    name: fr
+                    widget: text
+                    required: false
+                  - label: ES
+                    name: es
+                    widget: text
+                    required: false
+              - label: Potential benefits
+                name: benefits
+                widget: object
+                required: false
+                fields:
+                  - label: EN
+                    name: en
+                    widget: text
+                    required: false
+                  - label: FR
+                    name: fr
+                    widget: text
+                    required: false
+                  - label: ES
+                    name: es
+                    widget: text
+                    required: false
+              - label: Illustration
+                name: image
+                widget: image
+                required: false
+                choose_url: false
+                media_library:
+                  config:
+                    max_file_size: 5000000
+              - label: Image alternative text
+                name: imageAlt
+                widget: object
+                required: false
+                fields:
+                  - label: EN
+                    name: en
+                    widget: string
+                    required: false
+                  - label: FR
+                    name: fr
+                    widget: string
+                    required: false
+                  - label: ES
+                    name: es
+                    widget: string
+                    required: false
+              - label: Potential contributions by language
+                name: contributions
+                widget: object
+                fields:
+                  - label: EN
+                    name: en
+                    widget: list
+                    required: false
+                    field:
+                      label: Text
+                      name: text
+                      widget: string
+                  - label: FR
+                    name: fr
+                    widget: list
+                    required: false
+                    field:
+                      label: Text
+                      name: text
+                      widget: string
+                  - label: ES
+                    name: es
+                    widget: list
+                    required: false
+                    field:
+                      label: Text
+                      name: text
+                      widget: string
+            summary: "{{fields.id}}"
+    preview_path: /#nautic-development
+  - name: experience
+    label: Experience
+    delete: false
+    editor:
+      preview: true
+    files:
+      - label: Experience
+        name: experience
+        file: src/content/admin/experience.json
+        fields:
+          - label: Professional experiences
+            name: items
+            widget: list
+            required: false
+            fields:
+              - *a4
+              - *a5
+              - *a6
+              - *a7
+              - *a8
+              - label: Role or mission
+                name: title
+                widget: object
+                required: false
+                fields:
+                  - label: EN
+                    name: en
+                    widget: text
+                    required: false
+                  - label: FR
+                    name: fr
+                    widget: text
+                    required: false
+                  - label: ES
+                    name: es
+                    widget: text
+                    required: false
+              - label: Organisation
+                name: organization
+                widget: string
+                required: false
+              - label: Show organisation
+                name: showOrganization
+                widget: boolean
+                required: false
+                default: false
+              - label: Sector
+                name: sector
+                widget: string
+                required: false
+              - label: Country or region
+                name: region
+                widget: string
+                required: false
+              - label: Start date
+                name: startDate
+                widget: datetime
+                required: false
+              - label: End date
+                name: endDate
+                widget: datetime
+                required: false
+              - label: Ongoing
+                name: ongoing
+                widget: boolean
+                required: false
+                default: false
+              - label: Context
+                name: context
+                widget: object
+                required: false
+                fields:
+                  - label: EN
+                    name: en
+                    widget: text
+                    required: false
+                  - label: FR
+                    name: fr
+                    widget: text
+                    required: false
+                  - label: ES
+                    name: es
+                    widget: text
+                    required: false
+              - label: Main responsibilities
+                name: responsibilities
+                widget: object
+                required: false
+                fields:
+                  - label: EN
+                    name: en
+                    widget: text
+                    required: false
+                  - label: FR
+                    name: fr
+                    widget: text
+                    required: false
+                  - label: ES
+                    name: es
+                    widget: text
+                    required: false
+              - label: Expertise used
+                name: expertiseIds
+                widget: list
+                required: false
+                field:
+                  label: Value
+                  name: value
+                  widget: string
+              - label: Skills acquired
+                name: skillsAcquired
+                widget: object
+                required: false
+                fields:
+                  - label: EN
+                    name: en
+                    widget: text
+                    required: false
+                  - label: FR
+                    name: fr
+                    widget: text
+                    required: false
+                  - label: ES
+                    name: es
+                    widget: text
+                    required: false
+              - label: Professional lessons
+                name: lessons
+                widget: object
+                required: false
+                fields:
+                  - label: EN
+                    name: en
+                    widget: text
+                    required: false
+                  - label: FR
+                    name: fr
+                    widget: text
+                    required: false
+                  - label: ES
+                    name: es
+                    widget: text
+                    required: false
+              - label: Verified achievements
+                name: achievements
+                widget: object
+                required: false
+                fields:
+                  - label: EN
+                    name: en
+                    widget: text
+                    required: false
+                  - label: FR
+                    name: fr
+                    widget: text
+                    required: false
+                  - label: ES
+                    name: es
+                    widget: text
+                    required: false
+              - label: Measured results
+                name: results
+                widget: object
+                required: false
+                fields:
+                  - label: EN
+                    name: en
+                    widget: text
+                    required: false
+                  - label: FR
+                    name: fr
+                    widget: text
+                    required: false
+                  - label: ES
+                    name: es
+                    widget: text
+                    required: false
+              - label: Illustration
+                name: image
+                widget: image
+                required: false
+                choose_url: false
+                media_library:
+                  config:
+                    max_file_size: 5000000
+            summary: "{{fields.id}}"
+  - name: maritime-journey
+    label: Maritime Journey
+    delete: false
+    editor:
+      preview: true
+    files:
+      - label: Maritime Journey
+        name: maritime-journey
+        file: src/content/admin/maritime-journey.json
+        fields:
+          - label: Journeys
+            name: items
+            widget: list
+            required: false
+            fields:
+              - *a4
+              - *a5
+              - *a6
+              - *a7
+              - *a8
+              - label: Title
+                name: title
+                widget: object
+                required: false
+                fields:
+                  - label: EN
+                    name: en
+                    widget: text
+                    required: false
+                  - label: FR
+                    name: fr
+                    widget: text
+                    required: false
+                  - label: ES
+                    name: es
+                    widget: text
+                    required: false
+              - label: Description
+                name: description
+                widget: object
+                required: false
+                fields:
+                  - label: EN
+                    name: en
+                    widget: text
+                    required: false
+                  - label: FR
+                    name: fr
+                    widget: text
+                    required: false
+                  - label: ES
+                    name: es
+                    widget: text
+                    required: false
+              - label: Journey type
+                name: journeyType
+                widget: string
+                required: false
+              - label: Departure place
+                name: departure
+                widget: string
+                required: false
+              - label: Destination
+                name: destination
+                widget: string
+                required: false
+              - label: Planned departure
+                name: plannedDeparture
+                widget: datetime
+                required: false
+              - label: Actual departure
+                name: actualDeparture
+                widget: datetime
+                required: false
+              - label: Planned arrival
+                name: plannedArrival
+                widget: datetime
+                required: false
+              - label: Actual arrival
+                name: actualArrival
+                widget: datetime
+                required: false
+              - label: Estimated duration
+                name: estimatedDuration
+                widget: string
+                required: false
+              - label: Actual duration
+                name: actualDuration
+                widget: string
+                required: false
+              - label: Journey state
+                name: journeyStatus
+                widget: select
+                options:
+                  - planned
+                  - ongoing
+                  - completed
+                  - postponed
+                  - cancelled
+                default: planned
+              - label: Boat type
+                name: boatType
+                widget: string
+                required: false
+              - label: Main photo
+                name: image
+                widget: image
+                required: false
+                choose_url: false
+                media_library:
+                  config:
+                    max_file_size: 5000000
+              - label: Gallery
+                name: gallery
+                widget: list
+                required: false
+                field:
+                  label: Photo
+                  name: photo
+                  widget: image
+                  required: false
+                  choose_url: false
+                  media_library:
+                    config:
+                      max_file_size: 5000000
+              - label: Observations
+                name: observations
+                widget: object
+                required: false
+                fields:
+                  - label: EN
+                    name: en
+                    widget: text
+                    required: false
+                  - label: FR
+                    name: fr
+                    widget: text
+                    required: false
+                  - label: ES
+                    name: es
+                    widget: text
+                    required: false
+              - label: Lessons
+                name: lessons
+                widget: object
+                required: false
+                fields:
+                  - label: EN
+                    name: en
+                    widget: text
+                    required: false
+                  - label: FR
+                    name: fr
+                    widget: text
+                    required: false
+                  - label: ES
+                    name: es
+                    widget: text
+                    required: false
+              - label: Skills developed
+                name: skills
+                widget: list
+                required: false
+                field:
+                  label: Value
+                  name: value
+                  widget: string
+              - label: Stages
+                name: stages
+                widget: list
+                required: false
+                fields:
+                  - label: Stable ID
+                    name: id
+                    widget: string
+                  - label: Title
+                    name: title
+                    widget: object
+                    required: false
+                    fields:
+                      - label: EN
+                        name: en
+                        widget: text
+                        required: false
+                      - label: FR
+                        name: fr
+                        widget: text
+                        required: false
+                      - label: ES
+                        name: es
+                        widget: text
+                        required: false
+                  - label: Date
+                    name: date
+                    widget: datetime
+                    required: false
+                  - label: Place
+                    name: place
+                    widget: string
+                    required: false
+                  - label: Description
+                    name: description
+                    widget: object
+                    required: false
+                    fields:
+                      - label: EN
+                        name: en
+                        widget: text
+                        required: false
+                      - label: FR
+                        name: fr
+                        widget: text
+                        required: false
+                      - label: ES
+                        name: es
+                        widget: text
+                        required: false
+                  - label: Photos
+                    name: photos
+                    widget: list
+                    required: false
+                    field:
+                      label: Photo
+                      name: photo
+                      widget: image
+                      required: false
+                      choose_url: false
+                      media_library:
+                        config:
+                          max_file_size: 5000000
+                  - label: Professional observations
+                    name: observations
+                    widget: object
+                    required: false
+                    fields:
+                      - label: EN
+                        name: en
+                        widget: text
+                        required: false
+                      - label: FR
+                        name: fr
+                        widget: text
+                        required: false
+                      - label: ES
+                        name: es
+                        widget: text
+                        required: false
+                  - label: Lessons
+                    name: lessons
+                    widget: object
+                    required: false
+                    fields:
+                      - label: EN
+                        name: en
+                        widget: text
+                        required: false
+                      - label: FR
+                        name: fr
+                        widget: text
+                        required: false
+                      - label: ES
+                        name: es
+                        widget: text
+                        required: false
+                  - label: Publication status
+                    name: status
+                    widget: select
+                    options:
+                      - draft
+                      - published
+                    default: draft
+                  - label: Visible
+                    name: visible
+                    widget: boolean
+                    required: false
+                    default: false
+                summary: "{{fields.title.en}}"
+            summary: "{{fields.id}}"
+  - name: insights
+    label: Insights
+    delete: false
+    editor:
+      preview: true
+    files:
+      - label: Insights
+        name: insights
+        file: src/content/admin/insights.json
+        fields:
+          - label: Articles
+            name: items
+            widget: list
+            required: false
+            fields:
+              - *a4
+              - *a5
+              - *a6
+              - *a7
+              - *a8
+              - label: URL slug
+                name: slug
+                widget: string
+              - label: Title
+                name: title
+                widget: object
+                required: false
+                fields:
+                  - label: EN
+                    name: en
+                    widget: text
+                    required: false
+                  - label: FR
+                    name: fr
+                    widget: text
+                    required: false
+                  - label: ES
+                    name: es
+                    widget: text
+                    required: false
+              - label: Subtitle
+                name: subtitle
+                widget: object
+                required: false
+                fields:
+                  - label: EN
+                    name: en
+                    widget: text
+                    required: false
+                  - label: FR
+                    name: fr
+                    widget: text
+                    required: false
+                  - label: ES
+                    name: es
+                    widget: text
+                    required: false
+              - label: Summary
+                name: summary
+                widget: object
+                required: false
+                fields:
+                  - label: EN
+                    name: en
+                    widget: text
+                    required: false
+                  - label: FR
+                    name: fr
+                    widget: text
+                    required: false
+                  - label: ES
+                    name: es
+                    widget: text
+                    required: false
+              - label: Article
+                name: body
+                widget: object
+                required: false
+                fields:
+                  - label: EN
+                    name: en
+                    widget: markdown
+                    required: false
+                  - label: FR
+                    name: fr
+                    widget: markdown
+                    required: false
+                  - label: ES
+                    name: es
+                    widget: markdown
+                    required: false
+              - label: Author
+                name: author
+                widget: string
+                required: false
+              - label: Created at
+                name: createdAt
+                widget: datetime
+                required: false
+              - label: Published at
+                name: publishedAt
+                widget: datetime
+                required: false
+              - label: Updated at
+                name: updatedAt
+                widget: datetime
+                required: false
+              - label: Category
+                name: category
+                widget: string
+                required: false
+              - label: Tags
+                name: tags
+                widget: list
+                required: false
+                field:
+                  label: Value
+                  name: value
+                  widget: string
+              - label: Main image
+                name: image
+                widget: image
+                required: false
+                choose_url: false
+                media_library:
+                  config:
+                    max_file_size: 5000000
+              - label: Image alternative text
+                name: imageAlt
+                widget: object
+                required: false
+                fields:
+                  - label: EN
+                    name: en
+                    widget: string
+                    required: false
+                  - label: FR
+                    name: fr
+                    widget: string
+                    required: false
+                  - label: ES
+                    name: es
+                    widget: string
+                    required: false
+              - label: Sources and references
+                name: sources
+                widget: list
+                required: false
+                field:
+                  label: Value
+                  name: value
+                  widget: string
+              - label: Related article IDs
+                name: relatedIds
+                widget: list
+                required: false
+                field:
+                  label: Value
+                  name: value
+                  widget: string
+              - label: SEO title
+                name: seoTitle
+                widget: object
+                required: false
+                fields:
+                  - label: EN
+                    name: en
+                    widget: text
+                    required: false
+                  - label: FR
+                    name: fr
+                    widget: text
+                    required: false
+                  - label: ES
+                    name: es
+                    widget: text
+                    required: false
+              - label: SEO description
+                name: seoDescription
+                widget: object
+                required: false
+                fields:
+                  - label: EN
+                    name: en
+                    widget: text
+                    required: false
+                  - label: FR
+                    name: fr
+                    widget: text
+                    required: false
+                  - label: ES
+                    name: es
+                    widget: text
+                    required: false
+              - label: Open Graph image
+                name: ogImage
+                widget: image
+                required: false
+                choose_url: false
+                media_library:
+                  config:
+                    max_file_size: 5000000
+              - label: Featured
+                name: featured
+                widget: boolean
+                required: false
+                default: false
+            summary: "{{fields.id}}"
+  - name: opportunities
+    label: Opportunities
+    delete: false
+    editor:
+      preview: true
+    files:
+      - label: Opportunities
+        name: opportunities
+        file: src/content/admin/opportunities.json
+        fields:
+          - label: Visible
+            name: visible
+            widget: boolean
+            required: false
+            default: false
+          - *a8
+          - label: Section title
+            name: title
+            widget: object
+            required: false
+            fields:
+              - label: EN
+                name: en
+                widget: text
+                required: false
+              - label: FR
+                name: fr
+                widget: text
+                required: false
+              - label: ES
+                name: es
+                widget: text
+                required: false
+          - label: Introduction
+            name: intro
+            widget: object
+            required: false
+            fields:
+              - label: EN
+                name: en
+                widget: text
+                required: false
+              - label: FR
+                name: fr
+                widget: text
+                required: false
+              - label: ES
+                name: es
+                widget: text
+                required: false
+          - label: Professional availability
+            name: availability
+            widget: select
+            options:
+              - unconfirmed
+              - available
+              - unavailable
+              - by-arrangement
+            default: unconfirmed
+          - label: Available from
+            name: availableFrom
+            widget: datetime
+            required: false
+          - label: Collaboration types
+            name: collaborationTypes
+            widget: select
+            multiple: true
+            required: false
+            options:
+              - employment
+              - consulting
+              - freelance
+              - project
+              - partnership
+          - label: Roles sought
+            name: roles
+            widget: object
+            required: false
+            fields:
+              - label: EN
+                name: en
+                widget: text
+                required: false
+              - label: FR
+                name: fr
+                widget: text
+                required: false
+              - label: ES
+                name: es
+                widget: text
+                required: false
+          - label: Mission types
+            name: missions
+            widget: object
+            required: false
+            fields:
+              - label: EN
+                name: en
+                widget: text
+                required: false
+              - label: FR
+                name: fr
+                widget: text
+                required: false
+              - label: ES
+                name: es
+                widget: text
+                required: false
+          - label: Preferred sectors
+            name: sectors
+            widget: object
+            required: false
+            fields:
+              - label: EN
+                name: en
+                widget: text
+                required: false
+              - label: FR
+                name: fr
+                widget: text
+                required: false
+              - label: ES
+                name: es
+                widget: text
+                required: false
+          - label: Geographic regions
+            name: regions
+            widget: object
+            required: false
+            fields:
+              - label: EN
+                name: en
+                widget: text
+                required: false
+              - label: FR
+                name: fr
+                widget: text
+                required: false
+              - label: ES
+                name: es
+                widget: text
+                required: false
+          - label: Mobility
+            name: mobility
+            widget: object
+            required: false
+            fields:
+              - label: EN
+                name: en
+                widget: text
+                required: false
+              - label: FR
+                name: fr
+                widget: text
+                required: false
+              - label: ES
+                name: es
+                widget: text
+                required: false
+          - label: Remote work
+            name: remoteWork
+            widget: select
+            options:
+              - unconfirmed
+              - yes
+              - no
+              - hybrid
+            default: unconfirmed
+          - label: Working languages
+            name: workingLanguages
+            widget: list
+            required: false
+            field:
+              label: Value
+              name: value
+              widget: string
+          - label: Call to action
+            name: cta
+            widget: object
+            required: false
+            fields:
+              - label: EN
+                name: en
+                widget: text
+                required: false
+              - label: FR
+                name: fr
+                widget: text
+                required: false
+              - label: ES
+                name: es
+                widget: text
+                required: false
+          - label: Contact link
+            name: contactUrl
+            widget: string
+            required: false
+  - name: contact
+    label: Contact
+    delete: false
     editor:
       preview: true
     files:
@@ -157,50 +2179,640 @@ collections:
         name: contact
         file: src/config/site.json
         fields:
-          - { label: Contact email, name: contactEmail, widget: string }
+          - label: Professional email
+            name: contactEmail
+            widget: string
+          - label: Show email
+            name: showEmail
+            widget: boolean
+            required: false
+            default: true
+          - label: Professional phone
+            name: phone
+            widget: string
+            required: false
+          - label: Show phone
+            name: showPhone
+            widget: boolean
+            required: false
+            default: false
+          - label: LinkedIn URL
+            name: linkedin
+            widget: string
+            required: false
+          - label: Show LinkedIn
+            name: showLinkedin
+            widget: boolean
+            required: false
+            default: false
+          - label: GitHub URL
+            name: github
+            widget: string
+            required: false
+          - label: Show GitHub
+            name: showGithub
+            widget: boolean
+            required: false
+            default: false
+          - label: Other professional links
+            name: otherLinks
+            widget: list
+            required: false
+            fields:
+              - label: Label
+                name: label
+                widget: string
+              - label: HTTPS URL
+                name: url
+                widget: string
+              - label: Visible
+                name: visible
+                widget: boolean
+                required: false
+                default: false
+            summary: "{{fields.id}}"
+          - label: Downloadable CV
+            name: cv
+            widget: file
+            required: false
+            choose_url: false
+            media_library:
+              config:
+                max_file_size: 3000000
+          - label: Show CV
+            name: showCv
+            widget: boolean
+            required: false
+            default: false
+          - label: Section title
+            name: title
+            widget: object
+            required: false
+            fields:
+              - label: EN
+                name: en
+                widget: text
+                required: false
+              - label: FR
+                name: fr
+                widget: text
+                required: false
+              - label: ES
+                name: es
+                widget: text
+                required: false
+          - label: Contact text
+            name: text
+            widget: object
+            required: false
+            fields:
+              - label: EN
+                name: en
+                widget: text
+                required: false
+              - label: FR
+                name: fr
+                widget: text
+                required: false
+              - label: ES
+                name: es
+                widget: text
+                required: false
+          - label: Email button label
+            name: emailLabel
+            widget: object
+            required: false
+            fields:
+              - label: EN
+                name: en
+                widget: string
+                required: false
+              - label: FR
+                name: fr
+                widget: string
+                required: false
+              - label: ES
+                name: es
+                widget: string
+                required: false
+          - label: Enable form
+            name: formEnabled
+            widget: boolean
+            required: false
+            default: false
+          - label: Public form name
+            name: formName
+            widget: string
+            required: false
+          - label: Form labels
+            name: formLabels
+            widget: object
+            fields:
+              - label: Name
+                name: name
+                widget: object
+                fields:
+                  - label: EN
+                    name: en
+                    widget: string
+                  - label: FR
+                    name: fr
+                    widget: string
+                  - label: ES
+                    name: es
+                    widget: string
+              - label: Email
+                name: email
+                widget: object
+                fields:
+                  - label: EN
+                    name: en
+                    widget: string
+                  - label: FR
+                    name: fr
+                    widget: string
+                  - label: ES
+                    name: es
+                    widget: string
+              - label: Message
+                name: message
+                widget: object
+                fields:
+                  - label: EN
+                    name: en
+                    widget: string
+                  - label: FR
+                    name: fr
+                    widget: string
+                  - label: ES
+                    name: es
+                    widget: string
+              - label: Submit
+                name: submit
+                widget: object
+                fields:
+                  - label: EN
+                    name: en
+                    widget: string
+                  - label: FR
+                    name: fr
+                    widget: string
+                  - label: ES
+                    name: es
+                    widget: string
+  - name: navigation
+    label: Navigation
+    delete: false
+    editor:
+      preview: true
+    files:
       - label: Navigation
         name: navigation
         file: src/config/spaces.json
         fields:
-          - label: Destinations
+          - label: Spaces
             name: spaces
             widget: list
             allow_add: false
             allow_remove: false
             summary: "{{fields.id}}"
             fields:
-              - { label: ID, name: id, widget: select, options: [home, presentation, nautic-development] }
-              - { label: Kind, name: kind, widget: hidden }
-              - { label: Hash, name: hash, widget: string, required: false }
-              - { label: Visible, name: visible, widget: boolean }
-              - { label: Order, name: order, widget: number, value_type: int, min: 0 }
+              - label: Stable ID
+                name: id
+                widget: select
+                options:
+                  - home
+                  - presentation
+                  - nautic-development
+              - label: Internal name
+                name: internalName
+                widget: string
+              - label: Public label
+                name: label
+                widget: object
+                required: false
+                fields:
+                  - label: EN
+                    name: en
+                    widget: string
+                    required: false
+                  - label: FR
+                    name: fr
+                    widget: string
+                    required: false
+                  - label: ES
+                    name: es
+                    widget: string
+                    required: false
+              - label: Short description
+                name: description
+                widget: object
+                required: false
+                fields:
+                  - label: EN
+                    name: en
+                    widget: text
+                    required: false
+                  - label: FR
+                    name: fr
+                    widget: text
+                    required: false
+                  - label: ES
+                    name: es
+                    widget: text
+                    required: false
+              - label: Kind
+                name: kind
+                widget: hidden
+              - label: Hash
+                name: hash
+                widget: hidden
+              - label: Destination type
+                name: destinationType
+                widget: select
+                options:
+                  - anchor
+              - label: URL
+                name: url
+                widget: select
+                options:
+                  - /
+                  - "#presentation"
+                  - "#nautic-development"
+              - label: Icon
+                name: icon
+                widget: string
+                required: false
+              - label: Illustration
+                name: image
+                widget: image
+                required: false
+                choose_url: false
+                media_library:
+                  config:
+                    max_file_size: 5000000
+              - label: Order
+                name: order
+                widget: number
+                value_type: int
+                min: 0
+                required: false
+              - label: Visible
+                name: visible
+                widget: boolean
+                required: false
+                default: true
+              - label: Show on mobile
+                name: mobile
+                widget: boolean
+                required: false
+                default: true
+              - label: Show on tablet
+                name: tablet
+                widget: boolean
+                required: false
+                default: true
+              - label: Show on desktop
+                name: desktop
+                widget: boolean
+                required: false
+                default: true
+              - label: Show in main menu
+                name: inMenu
+                widget: boolean
+                required: false
+                default: true
+              - label: Show on home portal
+                name: inPortal
+                widget: boolean
+                required: false
+                default: false
+              - label: Publication status
+                name: status
+                widget: select
+                options:
+                  - draft
+                  - published
+          - label: Nautic Development sections
+            name: sections
+            widget: list
+            allow_add: false
+            allow_remove: false
+            summary: "{{fields.id}}"
+            fields:
+              - label: Stable ID
+                name: id
+                widget: select
+                options:
+                  - hero
+                  - professional-profile
+                  - expertise
+                  - industry-applications
+                  - contact
+              - label: Existing component
+                name: component
+                widget: select
+                options:
+                  - hero
+                  - professional-profile
+                  - expertise
+                  - industry-applications
+                  - contact
+              - label: Space
+                name: space
+                widget: hidden
+              - label: Order
+                name: order
+                widget: number
+                value_type: int
+                min: 0
+                required: false
+              - label: Visible
+                name: visible
+                widget: boolean
+                required: false
+                default: true
+  - name: appearance
+    label: Appearance
+    delete: false
+    editor:
+      preview: true
+    files:
       - label: Design
         name: design
         file: src/config/theme.json
         fields:
-          - label: Font
+          - label: Brand name
+            name: brandName
+            widget: string
+          - label: Signature
+            name: signature
+            widget: object
+            required: false
+            fields:
+              - label: EN
+                name: en
+                widget: string
+                required: false
+              - label: FR
+                name: fr
+                widget: string
+                required: false
+              - label: ES
+                name: es
+                widget: string
+                required: false
+          - label: Font legacy
             name: fontFamily
-            widget: select
-            options:
-              - { label: Arial, value: "Arial, Helvetica, sans-serif" }
-              - { label: Georgia, value: "Georgia, 'Times New Roman', serif" }
-          - { label: Corner radius (px), name: radiusPx, widget: number, value_type: int, min: 0, max: 24 }
-          - { label: Base spacing (px), name: spacingPx, widget: number, value_type: int, min: 12, max: 40 }
-          - { label: Temporary mark, name: mark, widget: string }
-          - { label: Logo image, name: logoUrl, widget: image, required: false }
+            widget: hidden
+          - label: Temporary mark
+            name: mark
+            widget: string
+          - label: Main logo
+            name: logoUrl
+            widget: image
+            required: false
+            choose_url: false
+            media_library:
+              config:
+                max_file_size: 5000000
+          - label: Alternate logo
+            name: logoAlt
+            widget: image
+            required: false
+            choose_url: false
+            media_library:
+              config:
+                max_file_size: 5000000
+          - label: Light logo
+            name: logoLight
+            widget: image
+            required: false
+            choose_url: false
+            media_library:
+              config:
+                max_file_size: 5000000
+          - label: Dark logo
+            name: logoDark
+            widget: image
+            required: false
+            choose_url: false
+            media_library:
+              config:
+                max_file_size: 5000000
+          - label: Favicon
+            name: favicon
+            widget: string
+          - label: Hero illustrations
+            name: heroImages
+            widget: list
+            required: false
+            field:
+              label: Image
+              name: image
+              widget: image
+              required: false
+              choose_url: false
+              media_library:
+                config:
+                  max_file_size: 5000000
           - label: Light theme
             name: light
             widget: object
             fields:
-              - { label: Background, name: background, widget: color }
-              - { label: Text, name: text, widget: color }
-              - { label: Secondary text, name: muted, widget: color }
-              - { label: Surface, name: surface, widget: color }
+              - label: background
+                name: background
+                widget: color
+              - label: surface
+                name: surface
+                widget: color
+              - label: text
+                name: text
+                widget: color
+              - label: muted
+                name: muted
+                widget: color
+              - label: primary
+                name: primary
+                widget: color
+              - label: secondary
+                name: secondary
+                widget: color
+              - label: accent
+                name: accent
+                widget: color
+              - label: border
+                name: border
+                widget: color
+              - label: button
+                name: button
+                widget: color
+              - label: buttonText
+                name: buttonText
+                widget: color
           - label: Dark theme
             name: dark
             widget: object
             fields:
-              - { label: Background, name: background, widget: color }
-              - { label: Text, name: text, widget: color }
-              - { label: Secondary text, name: muted, widget: color }
-              - { label: Surface, name: surface, widget: color }
+              - label: background
+                name: background
+                widget: color
+              - label: surface
+                name: surface
+                widget: color
+              - label: text
+                name: text
+                widget: color
+              - label: muted
+                name: muted
+                widget: color
+              - label: primary
+                name: primary
+                widget: color
+              - label: secondary
+                name: secondary
+                widget: color
+              - label: accent
+                name: accent
+                widget: color
+              - label: border
+                name: border
+                widget: color
+              - label: button
+                name: button
+                widget: color
+              - label: buttonText
+                name: buttonText
+                widget: color
+          - label: Heading font
+            name: headingFont
+            widget: select
+            options:
+              - Arial, Helvetica, sans-serif
+              - Georgia, 'Times New Roman', serif
+          - label: Body font
+            name: bodyFont
+            widget: select
+            options:
+              - Arial, Helvetica, sans-serif
+              - Georgia, 'Times New Roman', serif
+          - label: Base font size (px)
+            name: baseFontPx
+            widget: number
+            value_type: int
+            min: 14
+            max: 20
+            required: false
+          - label: Type scale
+            name: typeScale
+            widget: number
+            min: 1
+            max: 1.5
+            step: 0.05
+          - label: Heading weight
+            name: headingWeight
+            widget: number
+            value_type: int
+            min: 400
+            max: 800
+            required: false
+          - label: Body weight
+            name: bodyWeight
+            widget: number
+            value_type: int
+            min: 300
+            max: 700
+            required: false
+          - label: Line height
+            name: lineHeight
+            widget: number
+            min: 1.2
+            max: 2
+            step: 0.05
+          - label: Letter spacing (em)
+            name: letterSpacingEm
+            widget: number
+            min: -0.05
+            max: 0.1
+            step: 0.01
+          - label: Corner radius (px)
+            name: radiusPx
+            widget: number
+            value_type: int
+            min: 0
+            max: 24
+            required: false
+          - label: Base spacing (px)
+            name: spacingPx
+            widget: number
+            value_type: int
+            min: 12
+            max: 40
+            required: false
+          - label: Button style
+            name: buttonStyle
+            widget: select
+            options:
+              - outline
+              - solid
+          - label: Border style
+            name: borderStyle
+            widget: select
+            options:
+              - solid
+              - none
+          - label: Shadow style
+            name: shadowStyle
+            widget: select
+            options:
+              - none
+              - soft
+          - label: Maximum content width (px)
+            name: maxWidthPx
+            widget: number
+            value_type: int
+            min: 800
+            max: 1440
+            required: false
+          - label: Density
+            name: density
+            widget: select
+            options:
+              - compact
+              - comfortable
+          - label: Card style
+            name: cardStyle
+            widget: select
+            options:
+              - outlined
+              - filled
+          - label: Enable animations
+            name: animationsEnabled
+            widget: boolean
+            required: false
+            default: true
+          - label: Animation intensity
+            name: animationIntensity
+            widget: select
+            options:
+              - subtle
+              - normal
+          - label: Default theme
+            name: defaultTheme
+            widget: select
+            options:
+              - light
+              - dark
+              - system
+          - label: Follow system theme
+            name: followSystem
+            widget: boolean
+            required: false
+            default: true
+          - label: Show theme switch
+            name: showThemeToggle
+            widget: boolean
+            required: false
+            default: true
+show_preview_links: true
+locale: fr

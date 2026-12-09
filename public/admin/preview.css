@@ -1,0 +1,14 @@
+* { box-sizing: border-box; }
+body { margin: 0; color: #171717; background: #fff; font: 16px/1.55 Arial, Helvetica, sans-serif; }
+.cms-preview { padding: clamp(1rem, 3vw, 2rem); }
+.cms-preview > div + div, .cms-preview > section + section { margin-top: 3rem; padding-top: 2rem; border-top: 3px solid #171717; }
+.cms-locale { font-size: .75rem; font-weight: 700; letter-spacing: .15em; }
+.cms-hero { padding: 2rem 0; }
+.cms-hero h1 { font-size: clamp(2.5rem, 7vw, 5rem); line-height: 1.05; max-width: 13ch; }
+.cms-hero h1 span { display: block; }
+.cms-section { padding: 2rem 0; border-top: 1px solid #171717; }
+.cms-section h2 { font-size: clamp(1.7rem, 4vw, 3rem); }
+.cms-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 15rem), 1fr)); gap: .75rem; }
+.cms-card { padding: 1.25rem; border: 1px solid #595959; }
+.cms-card h3 { margin-top: 0; }
+.cms-card p { color: #595959; }

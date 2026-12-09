@@ -64,77 +64,44 @@
     "contactTitle": "Iniciar una conversación",
     "contactText": "Comparta el contexto y el reto. Después podremos hablar del siguiente paso más adecuado.",
     "sections": [
-      {"id": "pillars", "visible": true, "order": 0},
-      {"id": "method", "visible": true, "order": 1},
-      {"id": "opportunities", "visible": true, "order": 2},
-      {"id": "experience", "visible": false, "order": 3},
-      {"id": "education", "visible": false, "order": 4},
-      {"id": "languages", "visible": false, "order": 5},
-      {"id": "contact", "visible": true, "order": 6}
+      {
+        "id": "pillars",
+        "visible": true,
+        "order": 0
+      },
+      {
+        "id": "method",
+        "visible": true,
+        "order": 1
+      },
+      {
+        "id": "opportunities",
+        "visible": true,
+        "order": 2
+      },
+      {
+        "id": "experience",
+        "visible": false,
+        "order": 3
+      },
+      {
+        "id": "education",
+        "visible": false,
+        "order": 4
+      },
+      {
+        "id": "languages",
+        "visible": false,
+        "order": 5
+      },
+      {
+        "id": "contact",
+        "visible": true,
+        "order": 6
+      }
     ],
     "experienceTitle": "Experiencia",
-    "experiences": [
-      {
-        "role": "Project Manager · Product Owner · Scrum Master",
-        "organization": "Organizaciones y fechas por confirmar",
-        "period": "Por precisar",
-        "summary": "Funciones citadas en la web V0.1 para conectar la visión, las prioridades de producto y los equipos de TI.",
-        "visible": false,
-        "order": 0
-      },
-      {
-        "role": "Proyectos complejos en salud",
-        "organization": "Organizaciones y fechas por confirmar",
-        "period": "Por precisar",
-        "summary": "La web V0.1 menciona proyectos exigentes y de riesgo en los que importan la coordinación y la anticipación.",
-        "visible": false,
-        "order": 1
-      }
-    ],
     "educationTitle": "Formación",
-    "education": [
-      {
-        "qualification": "Máster en negocios, mencionado en la web V0.1",
-        "institution": "Centro por confirmar",
-        "period": "Por precisar",
-        "visible": false,
-        "order": 0
-      }
-    ],
-    "languagesTitle": "Idiomas",
-    "languages": [
-      { "language": "Francés", "level": "Nivel por precisar", "visible": false, "order": 0 },
-      { "language": "Español", "level": "Nivel por precisar", "visible": false, "order": 1 },
-      { "language": "Inglés", "level": "Nivel por precisar", "visible": false, "order": 2 }
-    ]
-  },
-  "nautic": {
-    "eyebrow": "Desarrollo náutico",
-    "title": "Proyectos y operaciones internacionales.",
-    "intro": "Una orientación profesional que combina gestión de proyectos, desarrollo de negocio y coordinación operativa, con el yachting como sector prioritario, pero no exclusivo.",
-    "focusTitle": "Áreas de interés",
-    "focus": [
-      {
-        "title": "Proyectos",
-        "body": "Estructurar objetivos, líneas de trabajo y decisiones entre lugares y equipos."
-      },
-      {
-        "title": "Negocio",
-        "body": "Explorar oportunidades y apoyar el desarrollo de colaboraciones."
-      },
-      {
-        "title": "Operaciones",
-        "body": "Coordinar personas, información y calendarios en contextos internacionales."
-      },
-      {
-        "title": "Digital",
-        "body": "Conectar las necesidades operativas con herramientas y procesos digitales útiles."
-      }
-    ],
-    "note": "El enfoque en el yachting describe una línea de desarrollo. Aquí no se presentan como adquiridas cualificaciones marítimas, referencias de clientes ni travesías futuras.",
-    "contactTitle": "Hablar de una oportunidad",
-    "contactText": "Abierto a conversaciones sobre empleo y consultoría en el yachting y en otros sectores.",
-    "featureImage": "",
-    "featureImageAlt": ""
+    "languagesTitle": "Idiomas"
   }
 }

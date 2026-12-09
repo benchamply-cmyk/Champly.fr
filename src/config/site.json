@@ -1,3 +1,24 @@
 {
-  "contactEmail": "ben.champly@gmail.com"
+  "contactEmail": "ben.champly@gmail.com",
+  "showEmail": true,
+  "phone": "",
+  "showPhone": false,
+  "linkedin": "",
+  "showLinkedin": false,
+  "github": "",
+  "showGithub": false,
+  "otherLinks": [],
+  "cv": "",
+  "showCv": false,
+  "title": { "en": "", "fr": "", "es": "" },
+  "text": { "en": "", "fr": "", "es": "" },
+  "emailLabel": { "en": "", "fr": "", "es": "" },
+  "formEnabled": false,
+  "formName": "champly-contact",
+  "formLabels": {
+    "name": { "en": "Name", "fr": "Nom", "es": "Nombre" },
+    "email": { "en": "Email", "fr": "E-mail", "es": "Correo electrónico" },
+    "message": { "en": "Message", "fr": "Message", "es": "Mensaje" },
+    "submit": { "en": "Send message", "fr": "Envoyer le message", "es": "Enviar mensaje" }
+  }
 }

@@ -53,6 +53,15 @@
     try { localStorage.setItem("champly-theme", root.dataset.theme); } catch {}
     syncTheme();
   });
+  for (const link of document.querySelectorAll("[data-nautic-target]")) {
+    link.addEventListener("click", (event) => {
+      const target = document.getElementById(link.dataset.nauticTarget);
+      if (!target || root.dataset.view !== "nautic-development") return;
+      event.preventDefault();
+      target.scrollIntoView({ behavior: "smooth", block: "start" });
+      target.focus({ preventScroll: true });
+    });
+  }
   addEventListener("hashchange", () => syncView(true));
   syncView(false);
   syncTheme();

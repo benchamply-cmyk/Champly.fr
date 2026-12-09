@@ -1,23 +1,125 @@
-{"spaces": [
-  {
-    "id": "home",
-    "kind": "hash",
-    "hash": "",
-    "visible": true,
-    "order": 0
-  },
-  {
-    "id": "presentation",
-    "kind": "hash",
-    "hash": "presentation",
-    "visible": true,
-    "order": 1
-  },
-  {
-    "id": "nautic-development",
-    "kind": "hash",
-    "hash": "nautic-development",
-    "visible": true,
-    "order": 2
-  }
-]}
+{
+  "spaces": [
+    {
+      "id": "home",
+      "kind": "hash",
+      "hash": "",
+      "internalName": "Home",
+      "label": {
+        "en": "",
+        "fr": "",
+        "es": ""
+      },
+      "description": {
+        "en": "",
+        "fr": "",
+        "es": ""
+      },
+      "destinationType": "anchor",
+      "url": "/",
+      "icon": "",
+      "image": "",
+      "mobile": true,
+      "tablet": true,
+      "desktop": true,
+      "inMenu": true,
+      "inPortal": false,
+      "status": "published",
+      "visible": true,
+      "order": 0
+    },
+    {
+      "id": "presentation",
+      "kind": "hash",
+      "hash": "presentation",
+      "internalName": "Presentation",
+      "label": {
+        "en": "",
+        "fr": "",
+        "es": ""
+      },
+      "description": {
+        "en": "",
+        "fr": "",
+        "es": ""
+      },
+      "destinationType": "anchor",
+      "url": "#presentation",
+      "icon": "",
+      "image": "",
+      "mobile": true,
+      "tablet": true,
+      "desktop": true,
+      "inMenu": true,
+      "inPortal": true,
+      "status": "published",
+      "visible": true,
+      "order": 1
+    },
+    {
+      "id": "nautic-development",
+      "kind": "hash",
+      "hash": "nautic-development",
+      "internalName": "Nautic Development",
+      "label": {
+        "en": "",
+        "fr": "",
+        "es": ""
+      },
+      "description": {
+        "en": "",
+        "fr": "",
+        "es": ""
+      },
+      "destinationType": "anchor",
+      "url": "#nautic-development",
+      "icon": "",
+      "image": "",
+      "mobile": true,
+      "tablet": true,
+      "desktop": true,
+      "inMenu": true,
+      "inPortal": true,
+      "status": "published",
+      "visible": true,
+      "order": 2
+    }
+  ],
+  "sections": [
+    {
+      "id": "hero",
+      "component": "hero",
+      "space": "nautic-development",
+      "order": 10,
+      "visible": true
+    },
+    {
+      "id": "professional-profile",
+      "component": "professional-profile",
+      "space": "nautic-development",
+      "order": 20,
+      "visible": true
+    },
+    {
+      "id": "expertise",
+      "component": "expertise",
+      "space": "nautic-development",
+      "order": 30,
+      "visible": true
+    },
+    {
+      "id": "industry-applications",
+      "component": "industry-applications",
+      "space": "nautic-development",
+      "order": 40,
+      "visible": true
+    },
+    {
+      "id": "contact",
+      "component": "contact",
+      "space": "nautic-development",
+      "order": 50,
+      "visible": true
+    }
+  ]
+}

@@ -64,77 +64,44 @@
     "contactTitle": "Start a conversation",
     "contactText": "Share the context and the challenge. We can then discuss the appropriate next step.",
     "sections": [
-      {"id": "pillars", "visible": true, "order": 0},
-      {"id": "method", "visible": true, "order": 1},
-      {"id": "opportunities", "visible": true, "order": 2},
-      {"id": "experience", "visible": false, "order": 3},
-      {"id": "education", "visible": false, "order": 4},
-      {"id": "languages", "visible": false, "order": 5},
-      {"id": "contact", "visible": true, "order": 6}
+      {
+        "id": "pillars",
+        "visible": true,
+        "order": 0
+      },
+      {
+        "id": "method",
+        "visible": true,
+        "order": 1
+      },
+      {
+        "id": "opportunities",
+        "visible": true,
+        "order": 2
+      },
+      {
+        "id": "experience",
+        "visible": false,
+        "order": 3
+      },
+      {
+        "id": "education",
+        "visible": false,
+        "order": 4
+      },
+      {
+        "id": "languages",
+        "visible": false,
+        "order": 5
+      },
+      {
+        "id": "contact",
+        "visible": true,
+        "order": 6
+      }
     ],
     "experienceTitle": "Experience",
-    "experiences": [
-      {
-        "role": "Project Manager · Product Owner · Scrum Master",
-        "organization": "Organizations and dates to confirm",
-        "period": "To be specified",
-        "summary": "Roles named on the V0.1 site, connecting vision, product priorities and IT teams.",
-        "visible": false,
-        "order": 0
-      },
-      {
-        "role": "Complex projects in healthcare",
-        "organization": "Organizations and dates to confirm",
-        "period": "To be specified",
-        "summary": "The V0.1 site mentions demanding, high-risk projects where coordination and anticipation matter.",
-        "visible": false,
-        "order": 1
-      }
-    ],
     "educationTitle": "Education",
-    "education": [
-      {
-        "qualification": "Business master's degree, mentioned on the V0.1 site",
-        "institution": "Institution to confirm",
-        "period": "To be specified",
-        "visible": false,
-        "order": 0
-      }
-    ],
-    "languagesTitle": "Languages",
-    "languages": [
-      { "language": "French", "level": "Level to confirm", "visible": false, "order": 0 },
-      { "language": "Spanish", "level": "Level to confirm", "visible": false, "order": 1 },
-      { "language": "English", "level": "Level to confirm", "visible": false, "order": 2 }
-    ]
-  },
-  "nautic": {
-    "eyebrow": "Nautic Development",
-    "title": "International projects and operations.",
-    "intro": "A professional direction combining project management, business development and operational coordination, with yachting as a priority sector rather than an exclusive one.",
-    "focusTitle": "Focus areas",
-    "focus": [
-      {
-        "title": "Projects",
-        "body": "Structuring goals, workstreams and decisions across locations and teams."
-      },
-      {
-        "title": "Business",
-        "body": "Exploring opportunities and supporting the development of partnerships."
-      },
-      {
-        "title": "Operations",
-        "body": "Coordinating people, information and timelines in international settings."
-      },
-      {
-        "title": "Digital",
-        "body": "Connecting operational needs with useful digital tools and processes."
-      }
-    ],
-    "note": "The yachting focus describes a direction of work. Maritime qualifications, client references and future voyages are not claimed here.",
-    "contactTitle": "Discuss an opportunity",
-    "contactText": "Open to employment and consulting conversations in yachting and other sectors.",
-    "featureImage": "",
-    "featureImageAlt": ""
+    "languagesTitle": "Languages"
   }
 }
