@@ -1,7 +1,9 @@
 ---
+import log from "../content/ocean.json";
 import { publicItems } from "../content/admin-schema.mjs";
 
 const { locale, path, ui, profile, editorial, expertise, industries, sections, contact } = Astro.props;
+const copy = log[locale];
 const byId = Object.fromEntries(sections.filter((section) => section.space === "nautic-development").map((section) => [section.id, section]));
 const enabled = (id) => byId[id]?.visible === true;
 const position = (id) => `order: ${byId[id]?.order ?? 0}`;
@@ -77,15 +79,22 @@ const industryCopy = editorial.industryHeader;
         </div>
       </section>}
 
+      <section class="content-section bridge" style={position("industry-applications")}>
+        <p class="eyebrow">CHAMPLY NAUTIC</p>
+        <h2>{copy.example}</h2><p>{copy.caseStudy}</p>
+        <div class="nautic-actions">{["companies","skippers"].map((id,i)=><a class="outline-button" href={"https://champly-yachting-v01.netlify.app/?lang="+locale+"#"+id}>{copy.targets[i]} ↗</a>)}</div>
+      </section>
       {enabled("contact") && (contact.showEmail || contact.formEnabled) && <section class="contact-panel" id="nautic-contact" style={position("contact")} tabindex="-1" aria-labelledby="nautic-contact-title">
         <div><p class="eyebrow">{ui.contact}</p><h2 id="nautic-contact-title">{contact.title[locale] || ui.contact}</h2>{contact.text[locale] && <p>{contact.text[locale]}</p>}</div>
         {contact.showEmail && <a class="outline-button" href={"mailto:" + contact.contactEmail}>{contact.emailLabel[locale] || ui.email}<span aria-hidden="true">↗</span></a>}
         {contact.formEnabled && <form class="contact-form" name={contact.formName} method="POST" data-netlify="true" data-netlify-honeypot="bot-field">
           <input type="hidden" name="form-name" value={contact.formName} />
           <p class="visually-hidden"><label>Bot field<input name="bot-field" /></label></p>
+          <label>{copy.reason}<select required name="topic">{copy.topics.map(topic=><option>{topic}</option>)}</select></label>
           <label>{contact.formLabels.name[locale]}<input name="name" autocomplete="name" required /></label>
           <label>{contact.formLabels.email[locale]}<input type="email" name="email" autocomplete="email" required /></label>
           <label>{contact.formLabels.message[locale]}<textarea name="message" rows="5" required></textarea></label>
+          <small>{copy.privacy}</small>
           <button type="submit">{contact.formLabels.submit[locale]}</button>
         </form>}
       </section>}

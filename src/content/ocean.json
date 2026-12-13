@@ -1,0 +1,107 @@
+{
+  "fr": {
+    "journey": "Carnet de bord",
+    "summary": "Projet de traversée en préparation. Le calendrier reste à confirmer.",
+    "alt": "Mouillage vu du ciel · illustration",
+    "roles": "Chef de projet IT, Product Owner et Scrum Master. Mon parcours inclut des projets dans la santé et sept ans en Espagne.",
+    "cv": "Télécharger le CV de synthèse",
+    "legal": "Mentions et confidentialité",
+    "privacy": "Le thème est mémorisé sur cet appareil. Le formulaire transmet vos coordonnées et votre message à Netlify pour permettre à Benjamin Champly de vous répondre. Pour demander la suppression de vos données, écrivez à l’adresse de contact.",
+    "example": "Cas pratique · préparer une rotation de flotte",
+    "caseStudy": "Exemple de mission pour une base de location. Entre le retour du matin et les départs de l’après-midi, je propose de regrouper les contrôles par bateau, d’attribuer chaque intervention et de signaler les retards au responsable de base. Indicateur à suivre : la part des bateaux prêts à l’heure.",
+    "targets": [
+      "Entreprises nautiques",
+      "Assistance skippers · pilote"
+    ],
+    "reason": "Motif",
+    "topics": [
+      "Projet nautique",
+      "Emploi",
+      "Conseil",
+      "Partenariat",
+      "Autre"
+    ],
+    "steps": [
+      [
+        "Préparation",
+        "France · départ envisagé le 27 décembre 2026",
+        "Avant le départ, les points à confirmer sont le bateau, la composition de l’équipage et le calendrier du convoyage."
+      ],
+      [
+        "Destination prévue",
+        "Tahiti · deux à trois mois estimés",
+        "Les étapes et les observations de bord seront documentées après confirmation. La traversée reste à réaliser."
+      ]
+    ]
+  },
+  "en": {
+    "journey": "Logbook",
+    "summary": "A planned ocean passage. Dates are subject to confirmation.",
+    "alt": "Aerial view of an anchorage · illustration",
+    "roles": "IT Project Manager, Product Owner and Scrum Master. My background includes healthcare projects and seven years in Spain.",
+    "cv": "Download short CV",
+    "legal": "Site information and privacy",
+    "privacy": "This device remembers your theme. The form sends your details and message to Netlify so Benjamin Champly can respond. Email the contact address to request deletion.",
+    "example": "Example assignment · fleet turnaround",
+    "caseStudy": "At a charter base, just a few hours separate morning returns from afternoon departures. I would group checks by boat, assign each task and flag delays to the base manager. The measure of success is the share of boats ready on time.",
+    "targets": [
+      "Yachting companies",
+      "Skipper support · pilot"
+    ],
+    "reason": "Enquiry",
+    "topics": [
+      "Yachting project",
+      "Employment",
+      "Consulting",
+      "Partnership",
+      "Other"
+    ],
+    "steps": [
+      [
+        "Preparation",
+        "France · proposed departure 27 December 2026",
+        "The boat, crew and delivery schedule still need to be confirmed before departure."
+      ],
+      [
+        "Planned destination",
+        "Tahiti · estimated two to three months",
+        "I will document the stops and observations once confirmed. The passage has yet to take place."
+      ]
+    ]
+  },
+  "es": {
+    "journey": "Bitácora",
+    "summary": "Travesía en preparación. Las fechas están pendientes de confirmación.",
+    "alt": "Vista aérea de un fondeadero · ilustración",
+    "roles": "Jefe de proyectos de TI, Product Owner y Scrum Master. Mi trayectoria incluye proyectos de salud y siete años en España.",
+    "cv": "Descargar CV resumido",
+    "legal": "Información legal y privacidad",
+    "privacy": "El dispositivo recuerda el tema elegido. El formulario envía tus datos y mensaje a Netlify para que Benjamin Champly pueda responderte. Para solicitar la supresión de tus datos, escribe al correo de contacto.",
+    "example": "Caso práctico · preparar una rotación de flota",
+    "caseStudy": "En una base de chárter hay pocas horas entre las llegadas y las nuevas salidas. Propongo agrupar los controles por barco, asignar las tareas y avisar al responsable de base de cualquier retraso. El indicador será el porcentaje de barcos listos a tiempo.",
+    "targets": [
+      "Empresas náuticas",
+      "Apoyo a patrones · piloto"
+    ],
+    "reason": "Motivo",
+    "topics": [
+      "Proyecto náutico",
+      "Empleo",
+      "Consultoría",
+      "Colaboración",
+      "Otro"
+    ],
+    "steps": [
+      [
+        "Preparación",
+        "Francia · salida prevista el 27 de diciembre de 2026",
+        "Antes de zarpar quedan por confirmar el barco, la tripulación y el calendario del traslado."
+      ],
+      [
+        "Destino previsto",
+        "Tahití · duración estimada de dos a tres meses",
+        "Documentaré las escalas y las observaciones a bordo una vez confirmadas. La travesía aún no se ha realizado."
+      ]
+    ]
+  }
+}

@@ -69,4 +69,4 @@ for (const mode of ["light", "dark"]) {
   }
 }
 
-console.log("Content, CMS collections, navigation and theme are valid. Text contrast meets WCAG AA.");
+console.log("Content, editorial files, navigation and theme are valid. Text contrast meets WCAG AA.");

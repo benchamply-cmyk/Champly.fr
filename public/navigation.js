@@ -8,6 +8,7 @@
   function viewFromHash() {
     const fragment = location.hash.slice(1);
     const available = root.dataset.visibleSpaces.split(" ");
+    if (fragment === "journey") return "journey";
     if (fragment === "main") return root.dataset.view || "home";
     if (available.includes("presentation") && (fragment === "presentation" || legacy.has(fragment))) return "presentation";
     if (available.includes("nautic-development") && fragment === "nautic-development") return "nautic-development";
@@ -17,7 +18,7 @@
   function syncView(focus) {
     const view = viewFromHash();
     const fragment = location.hash.slice(1);
-    const preservedHash = fragment === "presentation" || fragment === "nautic-development" || legacy.has(fragment)
+    const preservedHash = fragment === "journey" || fragment === "presentation" || fragment === "nautic-development" || legacy.has(fragment)
       ? location.hash
       : "";
     root.dataset.view = view;
@@ -34,7 +35,7 @@
         document.getElementById("main")?.focus({ preventScroll: true });
         return;
       }
-      const heading = document.getElementById(view === "home" ? "home-title" : view === "presentation" ? "presentation-title" : "nautic-title");
+      const heading = document.getElementById(view === "journey" ? "journey-title" : view === "home" ? "home-title" : view === "presentation" ? "presentation-title" : "nautic-title");
       heading?.focus({ preventScroll: true });
       if (legacy.has(location.hash.slice(1))) {
         document.getElementById(location.hash.slice(1))?.scrollIntoView();
@@ -58,7 +59,7 @@
       const target = document.getElementById(link.dataset.nauticTarget);
       if (!target || root.dataset.view !== "nautic-development") return;
       event.preventDefault();
-      target.scrollIntoView({ behavior: "smooth", block: "start" });
+      target.scrollIntoView({ behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "instant" : "smooth", block: "start" });
       target.focus({ preventScroll: true });
     });
   }

@@ -1,0 +1,48 @@
+@font-face{font-family:Manrope;src:url(/media/manrope-latin-wght-normal.woff2);font-weight:200 800;font-display:swap}
+@font-face{font-family:Bodoni;src:url(/media/bodoni-moda-latin-wght-normal.woff2);font-weight:400 900;font-display:swap}
+@font-face{font-family:Plex;src:url(/media/ibm-plex-mono-latin-400-normal.woff2);font-display:swap}
+html body{--font:Manrope,Arial,sans-serif;--heading-font:Bodoni,Georgia,serif;font-family:var(--font)}
+.brand-mark{border:0;width:2.65rem;height:2.65rem}
+.brand{font-family:var(--heading-font);font-size:1.24rem}
+.eyebrow,.destination-index,.card-number,.index,.language-switch{font:400 .76rem/1.5 Plex,monospace;letter-spacing:.08em;text-transform:uppercase;color:var(--accent)}
+.home-copy h1{font-size:clamp(3.1rem,7.3vw,7.2rem);line-height:1;letter-spacing:-.055em;margin:1.2rem 0}
+.home-copy .lead{max-width:37ch;font-size:clamp(1rem,1.35vw,1.23rem)}
+.home-grid{padding-block:2rem;gap:2rem}
+.home-links{margin-top:1.55rem}
+.destination{padding-block:1rem;border-color:var(--border-color)}
+.destination small{max-width:42ch;margin-top:.32rem}
+.destination strong{font-size:1.05rem}
+.home-grid .visual{width:100%;height:clamp(21rem,76svh,56rem);aspect-ratio:auto;border:0;border-radius:0;overflow:hidden}
+.visual .visual-image{border-radius:0;object-position:49% 62%;display:block}
+.visual::after{content:"01  /  OCEAN EXPLORER";position:absolute;bottom:0;left:0;padding:1.25rem 1.6rem;background:#0b202c;color:#f4f1ea;font: .73rem Plex;letter-spacing:.14em;border-top:3px solid #bc7952}
+.log{padding-block:3rem}
+html[data-enhanced=true][data-view=journey] main>[data-view=journey]{display:block}
+.log h1,.profile-view h1{font-size:clamp(2.6rem,6vw,6.6rem);letter-spacing:-.045em}
+.panorama{width:100%;height:clamp(13rem,34vw,30rem);object-fit:cover}
+.log ol{list-style:none;padding:0;border-top:1px solid var(--border-color);margin:2rem 0}
+.log details{border-bottom:1px solid var(--border-color);padding:1.5rem 0}
+.log summary,.legal summary{cursor:pointer}
+.log summary strong{display:block;font:500 clamp(1.35rem,3vw,2rem) var(--heading-font);margin:.4rem 0}
+.log details p,.bridge p,.legal p{max-width:62ch}
+.legal{max-width:32rem;overflow-wrap:anywhere}
+.contact-form select{display:block;font:inherit;color:var(--ink);background:var(--page);padding:.75rem;width:100%}
+.nautic-view h3,.profile-view h3{font-family:var(--font);font-weight:650;font-size:1.2rem;line-height:1.35}
+.nautic-hero{border-left:3px solid #bc7952;padding-inline-start:clamp(1rem,4vw,4rem)}
+@media(min-width:860px){
+ .home-grid{grid-template-columns:46% 50%;gap:4%}
+ .view-intro{display:grid;grid-template-columns:55% 40%;column-gap:5%;align-items:center}
+ .view-intro .eyebrow{grid-column:1/-1}
+}
+@media(max-width:1050px){.brand>span+span{display:none}.header-inner{gap:.4rem}}
+@media(max-width:859px){
+ .home-grid{grid-template-columns:100%;gap:1.35rem}
+ .home-copy{display:contents}
+ .home-copy h1,.home-copy .lead,.home-copy .eyebrow,.home-links{margin:0}
+ .home-grid .visual{grid-row:4;height:37svh;min-height:15rem}
+ .visual .visual-image{object-position:center 73%}
+}
+@media(prefers-reduced-motion:no-preference){.view{animation:arrive .36s ease-out}@keyframes arrive{from{opacity:.3;transform:translateY(6px)}}}
+.destination>span:last-child{font-size:0;width:12px;height:12px;border-top:1.5px solid;border-right:1.5px solid;position:relative}
+.destination>span:last-child::after{content:"";position:absolute;top:0;right:0;width:16px;height:1.5px;background:currentColor;transform-origin:right top;transform:rotate(-45deg)}
+@media(max-width:600px){.brand-mark{width:3.2rem}.header-inner{padding-block:.4rem}}
+@media(min-width:1051px) and (max-width:1180px){.header-inner{gap:.65rem}.desktop-nav{gap:.75rem}}

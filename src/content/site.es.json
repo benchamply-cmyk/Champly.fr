@@ -3,7 +3,7 @@
   "editorialStatus": "proposed",
   "meta": {
     "title": "Benjamin Champly — Proyectos, negocio y digital",
-    "description": "Perfil profesional en gestión de proyectos, desarrollo de negocio y transformación digital, con una perspectiva internacional."
+    "description": "Dirijo proyectos digitales y coordino equipos internacionales, con especial interés en las operaciones náuticas."
   },
   "ui": {
     "skip": "Ir al contenido",
@@ -21,12 +21,12 @@
     "footer": "Proyectos · Negocio · Digital"
   },
   "home": {
-    "eyebrow": "Un espacio profesional modular",
+    "eyebrow": "Proyectos y operaciones internacionales",
     "title": "Benjamin Champly",
-    "intro": "Proyectos, negocio y digital. Un espacio personal abierto a distintos sectores y al ámbito internacional.",
+    "intro": "Dirijo proyectos digitales y coordino equipos internacionales, con especial interés en las operaciones náuticas.",
     "presentationDescription": "Gestión de proyectos, producto y desarrollo de negocio.",
     "nauticDescription": "Proyectos y operaciones internacionales, con especial interés en el yachting.",
-    "visualLabel": "Explorar distintas direcciones",
+    "visualLabel": "Velero navegando en mar abierto",
     "visualImage": ""
   },
   "presentation": {
@@ -86,12 +86,12 @@
       },
       {
         "id": "education",
-        "visible": false,
+        "visible": true,
         "order": 4
       },
       {
         "id": "languages",
-        "visible": false,
+        "visible": true,
         "order": 5
       },
       {
