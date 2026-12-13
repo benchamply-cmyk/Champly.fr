@@ -1,5 +1,6 @@
 ---
 import "../styles/global.css";
+import "../styles/ocean.css";
 import themeData from "../config/theme.json";
 import { themeSchema } from "../content/schema.mjs";
 
@@ -58,6 +59,11 @@ const themeCSS = [
     <meta name="theme-color" content={theme.light.background} />
     <meta name="robots" content={robots} />
     <meta name="description" content={content.meta.description} />
+    <meta property="og:title" content={content.meta.title}/>
+    <meta property="og:description" content={content.meta.description}/>
+    <meta property="og:url" content={canonical}/>
+    <meta property="og:image" content={new URL("/media/sailing.webp", Astro.site).href}/>
+    <meta name="twitter:card" content="summary_large_image"/>
     <title>{content.meta.title}</title>
     <link rel="canonical" href={canonical} />
     {Object.entries(alternate).map(([code, value]) => <link rel="alternate" hreflang={code} href={new URL(value, Astro.site).toString()} />)}
@@ -70,7 +76,7 @@ const themeCSS = [
         const fragment = location.hash.slice(1);
         const legacy = ["expertises", "parcours", "methode", "contact"];
         const available = root.dataset.visibleSpaces.split(" ");
-        root.dataset.view = available.includes("presentation") && (fragment === "presentation" || legacy.includes(fragment))
+        root.dataset.view = fragment === "journey" ? "journey" : available.includes("presentation") && (fragment === "presentation" || legacy.includes(fragment))
           ? "presentation"
           : available.includes("nautic-development") && fragment === "nautic-development" ? "nautic-development" : "home";
         root.dataset.enhanced = "true";
